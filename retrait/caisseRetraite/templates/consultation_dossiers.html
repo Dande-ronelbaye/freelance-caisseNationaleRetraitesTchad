@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Consultation des Dossiers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+background: linear-gradient(to bottom, #b0b0b0, #000000);            height: 100vh;
+        }
+    </style>
+</head>
+<body class="bg-secondary text-white justify-content-center align-items-center">
+
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1"><h1 class="  fw-bold ">Consultation des Dossiers</h1></span>
+  </div>
+
+
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <form method="get"  class="d-flex" >
+      <input class="form-control me-2" type="text" name="q" placeholder="Nom Prenom,N°Enregistrement..." value="{{ query }}">
+      <button class="btn btn-info" type="submit">Rechercher</button>
+    </form>
+  </div>
+</nav>
+    </nav>
+  <!--  <form method="get">
+        <input type="text" name="q" placeholder=" Nom, Enregistrement..." value="{{ query }}">
+        <button type="submit" type="button" class="btn btn-info">Rechercher</button>
+    </form>
+-->
+    {% if results %}
+      <!--  <h2>Résultats de la recherche :</h2>-->
+       <table>
+    <thead>
+        <tr>
+            <th>Numéro d'enregistrement</th>
+            <th>Numéro de titre</th>
+            <th>Nom et prénom</th>
+            <th>Montant annuel</th>
+            <th>Montant trimestriel</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for result in results %}
+            <tr>
+                <td>{{ result.numeroEnregistrement }}</td>
+                <td>{{ result.numeroTitre }}</td>
+                <td>{{ result.nomPrenom }}</td>
+                <td>{{ result.montantAnnuel }}</td>
+                <td>{{ result.montantTrimestriel }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+    {% elif query %}
+        <p>Aucun résultat trouvé pour "{{ query }}".</p>
+    {% else %}
+        <p>Entrez un terme de recherche pour consulter les dossiers.</p>
+    {% endif %}
+</body>
+</html>

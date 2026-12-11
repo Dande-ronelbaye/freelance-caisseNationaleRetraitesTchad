@@ -1,0 +1,3814 @@
+{
+"Sheet1":[
+ {
+  "N° Enregistrement": "00003944",
+  "N° Titre": "TO002405",
+  "Nom et Prenom": "Vve DJIKOLMBAYE née MONGUIALE NADJIORNGAR",
+  "Montant Annuel": "308 844",
+  "Montant Trimestriel": "77 211",
+  "PTO": "77 211",
+  "SE": "0",
+  "Montant Total": "77 211"
+ },
+ {
+  "N° Enregistrement": "00003998",
+  "N° Titre": "TO002611",
+  "Nom et Prenom": "Vve MBAITOUBAM née SAKLAH DJIMADOUNGAR",
+  "Montant Annuel": "721 188",
+  "Montant Trimestriel": "180 297",
+  "PTO": "180 297",
+  "SE": "0",
+  "Montant Total": "180 297"
+ },
+ {
+  "N° Enregistrement": "00004004",
+  "N° Titre": "TO002628",
+  "Nom et Prenom": "Vve NGARKANDJI née TOBEI RUPHINE",
+  "Montant Annuel": "312 708",
+  "Montant Trimestriel": "78 177",
+  "PTO": "78 177",
+  "SE": "0",
+  "Montant Total": "78 177"
+ },
+ {
+  "N° Enregistrement": "00004009",
+  "N° Titre": "TO002638",
+  "Nom et Prenom": "Vve VEOUSMAN  ELISABETH née CLADEC  ELISABETH",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00027299",
+  "N° Titre": "TO002750",
+  "Nom et Prenom": "Vve VE NGAKOUTOU MBAIORIO née MBAILEMDANA BLAH HENRIETTE",
+  "Montant Annuel": "400 752",
+  "Montant Trimestriel": "100 188",
+  "PTO": "100 188",
+  "SE": "0",
+  "Montant Total": "100 188"
+ },
+ {
+  "N° Enregistrement": "00004063",
+  "N° Titre": "TO002755",
+  "Nom et Prenom": "Vve BETOMBAYE née SOTE MBALNOUDJI",
+  "Montant Annuel": "605 268",
+  "Montant Trimestriel": "151 317",
+  "PTO": "151 317",
+  "SE": "0",
+  "Montant Total": "151 317"
+ },
+ {
+  "N° Enregistrement": "00004091",
+  "N° Titre": "TO002875",
+  "Nom et Prenom": "Vve NDINTAMADJI HALDJIM née MBAIDO BONGO",
+  "Montant Annuel": "800 400",
+  "Montant Trimestriel": "200 100",
+  "PTO": "200 100",
+  "SE": "0",
+  "Montant Total": "200 100"
+ },
+ {
+  "N° Enregistrement": "00013135",
+  "N° Titre": "TO002895",
+  "Nom et Prenom": "Vve TCHOMBIGETNA OULONA née TCHOMBIGETNA OULONA NEE DJIMADJINGAR FATIME",
+  "Montant Annuel": "546 480",
+  "Montant Trimestriel": "136 620",
+  "PTO": "136 620",
+  "SE": "0",
+  "Montant Total": "136 620"
+ },
+ {
+  "N° Enregistrement": "00004113",
+  "N° Titre": "TO002924",
+  "Nom et Prenom": "Vve ACYL AHMAT née FATIME",
+  "Montant Annuel": "447 120",
+  "Montant Trimestriel": "111 780",
+  "PTO": "111 780",
+  "SE": "0",
+  "Montant Total": "111 780"
+ },
+ {
+  "N° Enregistrement": "00004175",
+  "N° Titre": "TO003110",
+  "Nom et Prenom": "Vve HISSEIN née AMNE DADI",
+  "Montant Annuel": "248 400",
+  "Montant Trimestriel": "62 100",
+  "PTO": "62 100",
+  "SE": "0",
+  "Montant Total": "62 100"
+ },
+ {
+  "N° Enregistrement": "00009737",
+  "N° Titre": "TO003162",
+  "Nom et Prenom": "Vve ASIA NGOLO N née TOUDJANI KARAMBE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00004194",
+  "N° Titre": "TO003211",
+  "Nom et Prenom": "Vve MAHAMAT née FATIME AWAT",
+  "Montant Annuel": "761 760",
+  "Montant Trimestriel": "190 440",
+  "PTO": "190 440",
+  "SE": "0",
+  "Montant Total": "190 440"
+ },
+ {
+  "N° Enregistrement": "00004195",
+  "N° Titre": "TO003212",
+  "Nom et Prenom": "Vve MAHAMAT née HADJE KHAMISSA",
+  "Montant Annuel": "855 600",
+  "Montant Trimestriel": "213 900",
+  "PTO": "213 900",
+  "SE": "0",
+  "Montant Total": "213 900"
+ },
+ {
+  "N° Enregistrement": "00004210",
+  "N° Titre": "TO003279",
+  "Nom et Prenom": "Vve GOSSADINA née NADJALDONGAR",
+  "Montant Annuel": "487 620",
+  "Montant Trimestriel": "121 905",
+  "PTO": "121 905",
+  "SE": "0",
+  "Montant Total": "121 905"
+ },
+ {
+  "N° Enregistrement": "00027522",
+  "N° Titre": "TO003341",
+  "Nom et Prenom": "Vve NDIEKHOR YOTHA née ASTA DAPI",
+  "Montant Annuel": "656 880",
+  "Montant Trimestriel": "164 220",
+  "PTO": "164 220",
+  "SE": "0",
+  "Montant Total": "164 220"
+ },
+ {
+  "N° Enregistrement": "00027528",
+  "N° Titre": "TO003365",
+  "Nom et Prenom": "Vve DJONGOURI GALI née IDJIME OUADINE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00027567",
+  "N° Titre": "TO003436",
+  "Nom et Prenom": "Vve ADOUM BAKOUMA née KADIDJA BIT KADADE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00004267",
+  "N° Titre": "TO003518",
+  "Nom et Prenom": "Vve GALMAYE née MARIAM SOUAD",
+  "Montant Annuel": "734 160",
+  "Montant Trimestriel": "183 540",
+  "PTO": "183 540",
+  "SE": "0",
+  "Montant Total": "183 540"
+ },
+ {
+  "N° Enregistrement": "00027646",
+  "N° Titre": "TO003703",
+  "Nom et Prenom": "Vve MOUSTAPHA KHASSIM née ZAHRA ABDRAMANE DOUTOUM",
+  "Montant Annuel": "325 680",
+  "Montant Trimestriel": "81 420",
+  "PTO": "81 420",
+  "SE": "0",
+  "Montant Total": "81 420"
+ },
+ {
+  "N° Enregistrement": "00004337",
+  "N° Titre": "TO003792",
+  "Nom et Prenom": "Vve KONGO née TOMEL MADELEINE",
+  "Montant Annuel": "695 108",
+  "Montant Trimestriel": "173 777",
+  "PTO": "173 777",
+  "SE": "0",
+  "Montant Total": "173 777"
+ },
+ {
+  "N° Enregistrement": "00004349",
+  "N° Titre": "TO003825",
+  "Nom et Prenom": "Vve BEKOUTOU née GANGUIM",
+  "Montant Annuel": "399 924",
+  "Montant Trimestriel": "99 981",
+  "PTO": "99 981",
+  "SE": "0",
+  "Montant Total": "99 981"
+ },
+ {
+  "N° Enregistrement": "00004354",
+  "N° Titre": "TO003833",
+  "Nom et Prenom": "Vve ADA NGARMANE née KODET DJIBRINE",
+  "Montant Annuel": "449 604",
+  "Montant Trimestriel": "112 401",
+  "PTO": "112 401",
+  "SE": "0",
+  "Montant Total": "112 401"
+ },
+ {
+  "N° Enregistrement": "00004357",
+  "N° Titre": "TO003836",
+  "Nom et Prenom": "Vve SANABE née DANDE KOGONGAR",
+  "Montant Annuel": "350 796",
+  "Montant Trimestriel": "87 699",
+  "PTO": "87 699",
+  "SE": "0",
+  "Montant Total": "87 699"
+ },
+ {
+  "N° Enregistrement": "00004387",
+  "N° Titre": "TO003928",
+  "Nom et Prenom": "Vve SADOU ELHADJ née FADIMATOU",
+  "Montant Annuel": "745 200",
+  "Montant Trimestriel": "186 300",
+  "PTO": "186 300",
+  "SE": "0",
+  "Montant Total": "186 300"
+ },
+ {
+  "N° Enregistrement": "00004390",
+  "N° Titre": "TO003931",
+  "Nom et Prenom": "Vve MARIE née BAKO",
+  "Montant Annuel": "710 424",
+  "Montant Trimestriel": "177 606",
+  "PTO": "177 606",
+  "SE": "0",
+  "Montant Total": "177 606"
+ },
+ {
+  "N° Enregistrement": "00010176",
+  "N° Titre": "TO004168",
+  "Nom et Prenom": "Vve VIKIHAUNINY N née FATIME AMOUZOU",
+  "Montant Annuel": "327 264",
+  "Montant Trimestriel": "81 816",
+  "PTO": "81 816",
+  "SE": "0",
+  "Montant Total": "81 816"
+ },
+ {
+  "N° Enregistrement": "00010183",
+  "N° Titre": "TO004333",
+  "Nom et Prenom": "Vve KANY PAGOUI IANA née KANY PAGOUI DEBORAH",
+  "Montant Annuel": "645 840",
+  "Montant Trimestriel": "161 460",
+  "PTO": "161 460",
+  "SE": "0",
+  "Montant Total": "161 460"
+ },
+ {
+  "N° Enregistrement": "00009788",
+  "N° Titre": "TO004428",
+  "Nom et Prenom": "Vve NGARASDE KONAYE née DOBEYE GALLOUM",
+  "Montant Annuel": "695 520",
+  "Montant Trimestriel": "173 880",
+  "PTO": "173 880",
+  "SE": "0",
+  "Montant Total": "173 880"
+ },
+ {
+  "N° Enregistrement": "00004538",
+  "N° Titre": "TO004470",
+  "Nom et Prenom": "Vve ADOUM YEMNGAYE née FATIME ASSANIA",
+  "Montant Annuel": "761 760",
+  "Montant Trimestriel": "190 440",
+  "PTO": "190 440",
+  "SE": "0",
+  "Montant Total": "190 440"
+ },
+ {
+  "N° Enregistrement": "00004587",
+  "N° Titre": "TO004742",
+  "Nom et Prenom": "Vve MADJADOUM née HAZOUNE GILLETTE",
+  "Montant Annuel": "919 080",
+  "Montant Trimestriel": "229 770",
+  "PTO": "229 770",
+  "SE": "0",
+  "Montant Total": "229 770"
+ },
+ {
+  "N° Enregistrement": "00004599",
+  "N° Titre": "TO004782",
+  "Nom et Prenom": "Vve DASSOUGUI née ZENABA",
+  "Montant Annuel": "695 520",
+  "Montant Trimestriel": "173 880",
+  "PTO": "173 880",
+  "SE": "0",
+  "Montant Total": "173 880"
+ },
+ {
+  "N° Enregistrement": "00004619",
+  "N° Titre": "TO004848",
+  "Nom et Prenom": "Vve DJIMALDEH née DAMNADJI",
+  "Montant Annuel": "750 720",
+  "Montant Trimestriel": "187 680",
+  "PTO": "187 680",
+  "SE": "0",
+  "Montant Total": "187 680"
+ },
+ {
+  "N° Enregistrement": "00004620",
+  "N° Titre": "TO004849",
+  "Nom et Prenom": "Vve ABDOULAYE NAGRIM née AMINA",
+  "Montant Annuel": "1 048 800",
+  "Montant Trimestriel": "262 200",
+  "PTO": "262 200",
+  "SE": "0",
+  "Montant Total": "262 200"
+ },
+ {
+  "N° Enregistrement": "00004633",
+  "N° Titre": "TO004882",
+  "Nom et Prenom": "Vve ADOUM EL GONI née MARLENE",
+  "Montant Annuel": "777 632",
+  "Montant Trimestriel": "194 408",
+  "PTO": "194 408",
+  "SE": "0",
+  "Montant Total": "194 408"
+ },
+ {
+  "N° Enregistrement": "00004701",
+  "N° Titre": "TO005106",
+  "Nom et Prenom": "Vve MBAIGOTO BESSANE née NON-YOM",
+  "Montant Annuel": "1 104 000",
+  "Montant Trimestriel": "276 000",
+  "PTO": "276 000",
+  "SE": "0",
+  "Montant Total": "276 000"
+ },
+ {
+  "N° Enregistrement": "00004749",
+  "N° Titre": "TO005247",
+  "Nom et Prenom": "Vve ROMBON OUGABET née LATEL MBODJE",
+  "Montant Annuel": "711 668",
+  "Montant Trimestriel": "177 917",
+  "PTO": "177 917",
+  "SE": "0",
+  "Montant Total": "177 917"
+ },
+ {
+  "N° Enregistrement": "00004770",
+  "N° Titre": "TO005498",
+  "Nom et Prenom": "Vve BERDOUM née ALLARARAM YAMASSOUM",
+  "Montant Annuel": "370 392",
+  "Montant Trimestriel": "92 598",
+  "PTO": "92 598",
+  "SE": "0",
+  "Montant Total": "92 598"
+ },
+ {
+  "N° Enregistrement": "00004777",
+  "N° Titre": "TO005515",
+  "Nom et Prenom": "Vve MBAIBIKEL née YOTOUDJIMADJI MARTINE",
+  "Montant Annuel": "704 216",
+  "Montant Trimestriel": "176 054",
+  "PTO": "176 054",
+  "SE": "0",
+  "Montant Total": "176 054"
+ },
+ {
+  "N° Enregistrement": "00004782",
+  "N° Titre": "TO005541",
+  "Nom et Prenom": "Vve NDIMANDJINGAR née LAYOM NGAHORDJAM",
+  "Montant Annuel": "562 008",
+  "Montant Trimestriel": "140 502",
+  "PTO": "140 502",
+  "SE": "0",
+  "Montant Total": "140 502"
+ },
+ {
+  "N° Enregistrement": "00004790",
+  "N° Titre": "TO005575",
+  "Nom et Prenom": "Vve OUSMAN DOUDJI née RAMATOU",
+  "Montant Annuel": "766 932",
+  "Montant Trimestriel": "191 733",
+  "PTO": "191 733",
+  "SE": "0",
+  "Montant Total": "191 733"
+ },
+ {
+  "N° Enregistrement": "00004822",
+  "N° Titre": "TO005680",
+  "Nom et Prenom": "Vve NGARAMADJI NGAROBE née KEIRO HELENE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00004832",
+  "N° Titre": "TO005704",
+  "Nom et Prenom": "Vve BASSALENGAR née DETADJIM",
+  "Montant Annuel": "632 592",
+  "Montant Trimestriel": "158 148",
+  "PTO": "158 148",
+  "SE": "0",
+  "Montant Total": "158 148"
+ },
+ {
+  "N° Enregistrement": "00004858",
+  "N° Titre": "TO005825",
+  "Nom et Prenom": "Vve ROALTA JACOB née KRATA RUTH",
+  "Montant Annuel": "629 280",
+  "Montant Trimestriel": "157 320",
+  "PTO": "157 320",
+  "SE": "0",
+  "Montant Total": "157 320"
+ },
+ {
+  "N° Enregistrement": "00004860",
+  "N° Titre": "TO005831",
+  "Nom et Prenom": "Vve HASSANE ADOUM née HASSANE ADOUM",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00004896",
+  "N° Titre": "TO005991",
+  "Nom et Prenom": "Vve MAHAMAT ADJID née ACHTA",
+  "Montant Annuel": "475 272",
+  "Montant Trimestriel": "118 818",
+  "PTO": "118 818",
+  "SE": "0",
+  "Montant Total": "118 818"
+ },
+ {
+  "N° Enregistrement": "00004912",
+  "N° Titre": "TO006068",
+  "Nom et Prenom": "Vve DJIMRATAH née AMELIE",
+  "Montant Annuel": "807 300",
+  "Montant Trimestriel": "201 825",
+  "PTO": "201 825",
+  "SE": "0",
+  "Montant Total": "201 825"
+ },
+ {
+  "N° Enregistrement": "00004914",
+  "N° Titre": "TO006099",
+  "Nom et Prenom": "Vve BATINDA née NELKEM DJOINGAR",
+  "Montant Annuel": "899 760",
+  "Montant Trimestriel": "224 940",
+  "PTO": "224 940",
+  "SE": "0",
+  "Montant Total": "224 940"
+ },
+ {
+  "N° Enregistrement": "00004922",
+  "N° Titre": "TO006121",
+  "Nom et Prenom": "Vve MAN-KE KARY née KEITA KHADIDJA",
+  "Montant Annuel": "774 320",
+  "Montant Trimestriel": "193 580",
+  "PTO": "193 580",
+  "SE": "0",
+  "Montant Total": "193 580"
+ },
+ {
+  "N° Enregistrement": "00005007",
+  "N° Titre": "TO006526",
+  "Nom et Prenom": "Vve SEID ALI née BESSO",
+  "Montant Annuel": "375 360",
+  "Montant Trimestriel": "93 840",
+  "PTO": "93 840",
+  "SE": "0",
+  "Montant Total": "93 840"
+ },
+ {
+  "N° Enregistrement": "00005059",
+  "N° Titre": "TO006705",
+  "Nom et Prenom": "Vve IBET MAHAMAT née REMADJI",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00045951",
+  "N° Titre": "TO006850",
+  "Nom et Prenom": "Vve DOUMRA MBAYADOUM N née KOULMEMNADJIRO",
+  "Montant Annuel": "794 880",
+  "Montant Trimestriel": "198 720",
+  "PTO": "198 720",
+  "SE": "0",
+  "Montant Total": "198 720"
+ },
+ {
+  "N° Enregistrement": "00005090",
+  "N° Titre": "TO006853",
+  "Nom et Prenom": "Vve NOUDJALBAYE née DOBOU MARTHE",
+  "Montant Annuel": "554 760",
+  "Montant Trimestriel": "138 690",
+  "PTO": "138 690",
+  "SE": "0",
+  "Montant Total": "138 690"
+ },
+ {
+  "N° Enregistrement": "00005099",
+  "N° Titre": "TO006875",
+  "Nom et Prenom": "Vve ABDEL RAHMAN née JEANNINE CHAVANEL",
+  "Montant Annuel": "745 200",
+  "Montant Trimestriel": "186 300",
+  "PTO": "186 300",
+  "SE": "0",
+  "Montant Total": "186 300"
+ },
+ {
+  "N° Enregistrement": "00005155",
+  "N° Titre": "TO007170",
+  "Nom et Prenom": "Vve NGAARIGUIM SADJANGAR née BALEYO DENEDONDE",
+  "Montant Annuel": "386 748",
+  "Montant Trimestriel": "96 687",
+  "PTO": "96 687",
+  "SE": "0",
+  "Montant Total": "96 687"
+ },
+ {
+  "N° Enregistrement": "00010279",
+  "N° Titre": "TO007254",
+  "Nom et Prenom": "Vve ABAKAR HAROUN née MARIA CARIDA",
+  "Montant Annuel": "289 860",
+  "Montant Trimestriel": "72 465",
+  "PTO": "72 465",
+  "SE": "0",
+  "Montant Total": "72 465"
+ },
+ {
+  "N° Enregistrement": "00005169",
+  "N° Titre": "TO007255",
+  "Nom et Prenom": "Vve GALINANGA BALLI née KIBO CRULEHI",
+  "Montant Annuel": "719 532",
+  "Montant Trimestriel": "179 883",
+  "PTO": "179 883",
+  "SE": "0",
+  "Montant Total": "179 883"
+ },
+ {
+  "N° Enregistrement": "00005180",
+  "N° Titre": "TO007338",
+  "Nom et Prenom": "Vve KAMOUGUE GUIDINGAR née NDANGUE IRENE",
+  "Montant Annuel": "731 400",
+  "Montant Trimestriel": "182 850",
+  "PTO": "182 850",
+  "SE": "0",
+  "Montant Total": "182 850"
+ },
+ {
+  "N° Enregistrement": "00041995",
+  "N° Titre": "TO007454",
+  "Nom et Prenom": "Vve YOUSSOUF ISSAKA née VE YOUSSOUF ISSAKA NEE FATIME ZARA",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00011403",
+  "N° Titre": "TO007651",
+  "Nom et Prenom": "Vve HAOUA VEUF BOUBA AMADOU née HAOUA VEUF BOUBA AMADOU",
+  "Montant Annuel": "320 436",
+  "Montant Trimestriel": "80 109",
+  "PTO": "80 109",
+  "SE": "0",
+  "Montant Total": "80 109"
+ },
+ {
+  "N° Enregistrement": "00011404",
+  "N° Titre": "TO007784",
+  "Nom et Prenom": "Vve ABAKAR ABDELHAMID N née KHADIDJA FOUZABI",
+  "Montant Annuel": "808 140",
+  "Montant Trimestriel": "202 035",
+  "PTO": "202 035",
+  "SE": "0",
+  "Montant Total": "202 035"
+ },
+ {
+  "N° Enregistrement": "00034452",
+  "N° Titre": "TO007805",
+  "Nom et Prenom": "Vve IBRAHIM KOROM née HAOUA HAMID",
+  "Montant Annuel": "692 996",
+  "Montant Trimestriel": "173 249",
+  "PTO": "173 249",
+  "SE": "0",
+  "Montant Total": "173 249"
+ },
+ {
+  "N° Enregistrement": "00034405",
+  "N° Titre": "TO007863",
+  "Nom et Prenom": "Vve BARIMNGONE MBAIKOL née DEAOUBE ALICE",
+  "Montant Annuel": "506 736",
+  "Montant Trimestriel": "126 684",
+  "PTO": "126 684",
+  "SE": "0",
+  "Montant Total": "126 684"
+ },
+ {
+  "N° Enregistrement": "00005261",
+  "N° Titre": "TO007942",
+  "Nom et Prenom": "Vve NGARSETTI DJI-ADNAR née RONELTA",
+  "Montant Annuel": "760 380",
+  "Montant Trimestriel": "190 095",
+  "PTO": "190 095",
+  "SE": "0",
+  "Montant Total": "190 095"
+ },
+ {
+  "N° Enregistrement": "00012342",
+  "N° Titre": "TO007979",
+  "Nom et Prenom": "Vve NGOTOLOUM KHIN-YOBLAGUE née NDONAN",
+  "Montant Annuel": "450 212",
+  "Montant Trimestriel": "112 553",
+  "PTO": "112 553",
+  "SE": "0",
+  "Montant Total": "112 553"
+ },
+ {
+  "N° Enregistrement": "00009806",
+  "N° Titre": "TO008006",
+  "Nom et Prenom": "Vve YOADIMNADJI PASCAL née MAYKADE NGAOKOUDOUM",
+  "Montant Annuel": "840 420",
+  "Montant Trimestriel": "210 105",
+  "PTO": "210 105",
+  "SE": "0",
+  "Montant Total": "210 105"
+ },
+ {
+  "N° Enregistrement": "00035562",
+  "N° Titre": "TO008073",
+  "Nom et Prenom": "Vve MBAISSANADJI BOLGUIREH ELOI née POREL MOUEBA",
+  "Montant Annuel": "565 600",
+  "Montant Trimestriel": "141 400",
+  "PTO": "141 400",
+  "SE": "0",
+  "Montant Total": "141 400"
+ },
+ {
+  "N° Enregistrement": "00011191",
+  "N° Titre": "TO008222",
+  "Nom et Prenom": "Vve OUMAR ABDOUL née KALTOUMA RAMADANE",
+  "Montant Annuel": "785 068",
+  "Montant Trimestriel": "196 267",
+  "PTO": "196 267",
+  "SE": "0",
+  "Montant Total": "196 267"
+ },
+ {
+  "N° Enregistrement": "00034724",
+  "N° Titre": "TO008337",
+  "Nom et Prenom": "Vve NOUALBAYE DJIMNODJI née ALLASSIRA AOUAL",
+  "Montant Annuel": "243 228",
+  "Montant Trimestriel": "60 807",
+  "PTO": "60 807",
+  "SE": "0",
+  "Montant Total": "60 807"
+ },
+ {
+  "N° Enregistrement": "00042687",
+  "N° Titre": "TO008339",
+  "Nom et Prenom": "Vve DOKOUBOU JOSEPH née VE DOKOUBOU JOSEPH NEE GUEMDJE JULIETTE",
+  "Montant Annuel": "981 180",
+  "Montant Trimestriel": "245 295",
+  "PTO": "245 295",
+  "SE": "0",
+  "Montant Total": "245 295"
+ },
+ {
+  "N° Enregistrement": "00012149",
+  "N° Titre": "TO008606",
+  "Nom et Prenom": "Vve BEDOUMDJE N. DJARANGAR née MOYOMBAYE CELESTINE",
+  "Montant Annuel": "759 732",
+  "Montant Trimestriel": "189 933",
+  "PTO": "189 933",
+  "SE": "0",
+  "Montant Total": "189 933"
+ },
+ {
+  "N° Enregistrement": "00011852",
+  "N° Titre": "TO008613",
+  "Nom et Prenom": "Vve SAMGUE N née FEMISSOU AMANI",
+  "Montant Annuel": "745 664",
+  "Montant Trimestriel": "186 416",
+  "PTO": "186 416",
+  "SE": "0",
+  "Montant Total": "186 416"
+ },
+ {
+  "N° Enregistrement": "00034726",
+  "N° Titre": "TO008644",
+  "Nom et Prenom": "Vve NDIGYENGAR RIMBARBAYE née RIKIMADJE JACQUELINE",
+  "Montant Annuel": "613 548",
+  "Montant Trimestriel": "153 387",
+  "PTO": "153 387",
+  "SE": "0",
+  "Montant Total": "153 387"
+ },
+ {
+  "N° Enregistrement": "00012036",
+  "N° Titre": "TO008711",
+  "Nom et Prenom": "Vve ASSNE MBATTA DARNACE née ACHTA NGABE",
+  "Montant Annuel": "719 736",
+  "Montant Trimestriel": "179 934",
+  "PTO": "179 934",
+  "SE": "0",
+  "Montant Total": "179 934"
+ },
+ {
+  "N° Enregistrement": "00034625",
+  "N° Titre": "TO008712",
+  "Nom et Prenom": "Vve NANDIGNAGAR MOUALO née NAOMI RAKIS",
+  "Montant Annuel": "599 888",
+  "Montant Trimestriel": "149 972",
+  "PTO": "149 972",
+  "SE": "89 982",
+  "Montant Total": "239 954"
+ },
+ {
+  "N° Enregistrement": "00011558",
+  "N° Titre": "TO008717",
+  "Nom et Prenom": "Vve CHOUEB IDRISS née KHADIDJA IBRAHIM",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "30 416",
+  "Montant Total": "90 416"
+ },
+ {
+  "N° Enregistrement": "00034729",
+  "N° Titre": "TO008727",
+  "Nom et Prenom": "Vve DJIBRINE NADENGAR née ACHTA AHMED",
+  "Montant Annuel": "1 044 524",
+  "Montant Trimestriel": "261 131",
+  "PTO": "261 131",
+  "SE": "0",
+  "Montant Total": "261 131"
+ },
+ {
+  "N° Enregistrement": "00011723",
+  "N° Titre": "TO008777",
+  "Nom et Prenom": "Vve KORBAYOM née NDOUNGAR",
+  "Montant Annuel": "474 156",
+  "Montant Trimestriel": "118 539",
+  "PTO": "118 539",
+  "SE": "0",
+  "Montant Total": "118 539"
+ },
+ {
+  "N° Enregistrement": "00035001",
+  "N° Titre": "TO008883",
+  "Nom et Prenom": "Vve GOSRENGAR MOYODINGAM née VE GOSRENGAR MOYODINGAM NEE DOBOU HELENE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00036081",
+  "N° Titre": "TO008933",
+  "Nom et Prenom": "Vve NGARASTAM née TOUSSEROM",
+  "Montant Annuel": "761 760",
+  "Montant Trimestriel": "190 440",
+  "PTO": "190 440",
+  "SE": "0",
+  "Montant Total": "190 440"
+ },
+ {
+  "N° Enregistrement": "00048275",
+  "N° Titre": "TO008970",
+  "Nom et Prenom": "Vve SOBDIBET HINSALBE N née MBAINAYE EUGENIE",
+  "Montant Annuel": "604 972",
+  "Montant Trimestriel": "151 243",
+  "PTO": "151 243",
+  "SE": "0",
+  "Montant Total": "151 243"
+ },
+ {
+  "N° Enregistrement": "00034592",
+  "N° Titre": "TO009052",
+  "Nom et Prenom": "Vve DEUDIBE KEDDEU PAUL née TCHAKNONE PADERE",
+  "Montant Annuel": "329 340",
+  "Montant Trimestriel": "82 335",
+  "PTO": "82 335",
+  "SE": "16 467",
+  "Montant Total": "98 802"
+ },
+ {
+  "N° Enregistrement": "00034634",
+  "N° Titre": "TO009064",
+  "Nom et Prenom": "Vve NDOIALA KEMIGO née NDOASSINGAR",
+  "Montant Annuel": "772 236",
+  "Montant Trimestriel": "193 059",
+  "PTO": "193 059",
+  "SE": "0",
+  "Montant Total": "193 059"
+ },
+ {
+  "N° Enregistrement": "00034915",
+  "N° Titre": "TO009084",
+  "Nom et Prenom": "Vve SEKIMBAYE BESSANE ANDRE née VE SEKIMBAYE BESSANE ANDRE NEE MARTHE AIMEE",
+  "Montant Annuel": "1 048 800",
+  "Montant Trimestriel": "262 200",
+  "PTO": "262 200",
+  "SE": "0",
+  "Montant Total": "262 200"
+ },
+ {
+  "N° Enregistrement": "00034472",
+  "N° Titre": "TO009088",
+  "Nom et Prenom": "Vve NGARTMBATENAN DJIMALNGAR née KOUTOU NGUETOBAYE",
+  "Montant Annuel": "404 892",
+  "Montant Trimestriel": "101 223",
+  "PTO": "101 223",
+  "SE": "0",
+  "Montant Total": "101 223"
+ },
+ {
+  "N° Enregistrement": "00042520",
+  "N° Titre": "TO009203",
+  "Nom et Prenom": "Vve ASSANA DINGAMNADJI née MAMAITA PATRICIA",
+  "Montant Annuel": "665 400",
+  "Montant Trimestriel": "166 350",
+  "PTO": "166 350",
+  "SE": "0",
+  "Montant Total": "166 350"
+ },
+ {
+  "N° Enregistrement": "00042289",
+  "N° Titre": "TO009249",
+  "Nom et Prenom": "Vve MBAIRASSEM BEN BELMBAYE née RONEL NGABAYE",
+  "Montant Annuel": "819 168",
+  "Montant Trimestriel": "204 792",
+  "PTO": "204 792",
+  "SE": "0",
+  "Montant Total": "204 792"
+ },
+ {
+  "N° Enregistrement": "00042523",
+  "N° Titre": "TO009420",
+  "Nom et Prenom": "Vve SIAMA KETEM DANDY née DJALDI TINA MITTA",
+  "Montant Annuel": "957 092",
+  "Montant Trimestriel": "239 273",
+  "PTO": "239 273",
+  "SE": "0",
+  "Montant Total": "239 273"
+ },
+ {
+  "N° Enregistrement": "00046209",
+  "N° Titre": "TO009441",
+  "Nom et Prenom": "Vve DANENGAR FELIX N née NGUETOLOUM KODOL",
+  "Montant Annuel": "930 192",
+  "Montant Trimestriel": "232 548",
+  "PTO": "232 548",
+  "SE": "0",
+  "Montant Total": "232 548"
+ },
+ {
+  "N° Enregistrement": "00045700",
+  "N° Titre": "TO009472",
+  "Nom et Prenom": "Vve BASSI NGAKOUTOU N née LARISSA BABA",
+  "Montant Annuel": "662 400",
+  "Montant Trimestriel": "165 600",
+  "PTO": "165 600",
+  "SE": "0",
+  "Montant Total": "165 600"
+ },
+ {
+  "N° Enregistrement": "00048780",
+  "N° Titre": "TO009511",
+  "Nom et Prenom": "Vve MOUSSA GOUKOUNI N née FATOUMA ABAKAR",
+  "Montant Annuel": "800 400",
+  "Montant Trimestriel": "200 100",
+  "PTO": "200 100",
+  "SE": "80 040",
+  "Montant Total": "280 140"
+ },
+ {
+  "N° Enregistrement": "00045193",
+  "N° Titre": "TO009615",
+  "Nom et Prenom": "Vve NDOYO EMILE N née NAMADINGAR HOMAL",
+  "Montant Annuel": "946 776",
+  "Montant Trimestriel": "236 694",
+  "PTO": "236 694",
+  "SE": "0",
+  "Montant Total": "236 694"
+ },
+ {
+  "N° Enregistrement": "00042248",
+  "N° Titre": "TO009699",
+  "Nom et Prenom": "Vve MORKEMNGAR DJIMRADE PASCAL NEE ADAMA née ADAMA ROSALIE",
+  "Montant Annuel": "1 086 868",
+  "Montant Trimestriel": "271 717",
+  "PTO": "271 717",
+  "SE": "0",
+  "Montant Total": "271 717"
+ },
+ {
+  "N° Enregistrement": "00042717",
+  "N° Titre": "TO009787",
+  "Nom et Prenom": "Vve BE EOUKENG DJAOGOL née NOUDJIMBADEM MBANG MADJI",
+  "Montant Annuel": "1 079 340",
+  "Montant Trimestriel": "269 835",
+  "PTO": "269 835",
+  "SE": "0",
+  "Montant Total": "269 835"
+ },
+ {
+  "N° Enregistrement": "00047697",
+  "N° Titre": "TO009876",
+  "Nom et Prenom": "Vve FACHKADI LOCKNA VI-DINA née NAMADJI SILE",
+  "Montant Annuel": "840 420",
+  "Montant Trimestriel": "210 105",
+  "PTO": "210 105",
+  "SE": "0",
+  "Montant Total": "210 105"
+ },
+ {
+  "N° Enregistrement": "00047926",
+  "N° Titre": "TO009877",
+  "Nom et Prenom": "Vve MBAÏDITAN SADOUM née KIGALI NGOÏ",
+  "Montant Annuel": "1 151 752",
+  "Montant Trimestriel": "287 938",
+  "PTO": "287 938",
+  "SE": "0",
+  "Montant Total": "287 938"
+ },
+ {
+  "N° Enregistrement": "00047606",
+  "N° Titre": "TO009888",
+  "Nom et Prenom": "Vve BEKOUTOU DJEMANDE née HALIME ALICE",
+  "Montant Annuel": "532 816",
+  "Montant Trimestriel": "133 204",
+  "PTO": "133 204",
+  "SE": "26 641",
+  "Montant Total": "159 845"
+ },
+ {
+  "N° Enregistrement": "00047617",
+  "N° Titre": "TO009906",
+  "Nom et Prenom": "Vve LANGARSOU ANOUEYE née DJEGOYE MARGUERITTE",
+  "Montant Annuel": "1 027 044",
+  "Montant Trimestriel": "256 761",
+  "PTO": "256 761",
+  "SE": "0",
+  "Montant Total": "256 761"
+ },
+ {
+  "N° Enregistrement": "00047980",
+  "N° Titre": "TO009931",
+  "Nom et Prenom": "Vve MADROMNGAR DJIMALLOUM née KADIDJA BANATE",
+  "Montant Annuel": "495 172",
+  "Montant Trimestriel": "123 793",
+  "PTO": "123 793",
+  "SE": "0",
+  "Montant Total": "123 793"
+ },
+ {
+  "N° Enregistrement": "00001690",
+  "N° Titre": "TO009957",
+  "Nom et Prenom": "Vve CADEAU DJIMET NGAMBOR née ILDJIME NDAIDE",
+  "Montant Annuel": "798 688",
+  "Montant Trimestriel": "199 672",
+  "PTO": "199 672",
+  "SE": "0",
+  "Montant Total": "199 672"
+ },
+ {
+  "N° Enregistrement": "00056275",
+  "N° Titre": "TO009958",
+  "Nom et Prenom": "Vve IDRISS ABDOULAYE née FATIME MOUSSA",
+  "Montant Annuel": "563 040",
+  "Montant Trimestriel": "140 760",
+  "PTO": "140 760",
+  "SE": "28 152",
+  "Montant Total": "168 912"
+ },
+ {
+  "N° Enregistrement": "00054653",
+  "N° Titre": "TO010087",
+  "Nom et Prenom": "Vve AMNE SALEH née TCHOROMA NGARBASSA",
+  "Montant Annuel": "358 660",
+  "Montant Trimestriel": "89 665",
+  "PTO": "89 665",
+  "SE": "0",
+  "Montant Total": "89 665"
+ },
+ {
+  "N° Enregistrement": "00054748",
+  "N° Titre": "TO010106",
+  "Nom et Prenom": "Vve BRAHIM MAMADOU née MILAMEM DIANDOUBA",
+  "Montant Annuel": "488 480",
+  "Montant Trimestriel": "122 120",
+  "PTO": "122 120",
+  "SE": "24 424",
+  "Montant Total": "146 544"
+ },
+ {
+  "N° Enregistrement": "00054794",
+  "N° Titre": "TO010165",
+  "Nom et Prenom": "Vve ADOUM KHAMIS née YODAMNE MARIE",
+  "Montant Annuel": "1 320 768",
+  "Montant Trimestriel": "330 192",
+  "PTO": "330 192",
+  "SE": "0",
+  "Montant Total": "330 192"
+ },
+ {
+  "N° Enregistrement": "00055377",
+  "N° Titre": "TO010236",
+  "Nom et Prenom": "Vve BRAHIM MAHAMOUT DINGUESS née BEINE ABDELMAOULLAH",
+  "Montant Annuel": "749 848",
+  "Montant Trimestriel": "187 462",
+  "PTO": "187 462",
+  "SE": "37 492",
+  "Montant Total": "224 954"
+ },
+ {
+  "N° Enregistrement": "00055181",
+  "N° Titre": "TO010265",
+  "Nom et Prenom": "Vve ALLADOUMGAR MOGUENARA née TEBAYE NAOMIE",
+  "Montant Annuel": "1 059 840",
+  "Montant Trimestriel": "264 960",
+  "PTO": "264 960",
+  "SE": "211 968",
+  "Montant Total": "476 928"
+ },
+ {
+  "N° Enregistrement": "00055392",
+  "N° Titre": "TO010282",
+  "Nom et Prenom": "Vve NODJIRAM MBAIDODET CLEMENT née AMINE DJIMRABAYE",
+  "Montant Annuel": "679 876",
+  "Montant Trimestriel": "169 969",
+  "PTO": "169 969",
+  "SE": "0",
+  "Montant Total": "169 969"
+ },
+ {
+  "N° Enregistrement": "00055433",
+  "N° Titre": "TO010346",
+  "Nom et Prenom": "Vve LAMY MADJIOSSE née REEDIM LIDIA BINDET",
+  "Montant Annuel": "446 016",
+  "Montant Trimestriel": "111 504",
+  "PTO": "111 504",
+  "SE": "44 600",
+  "Montant Total": "156 104"
+ },
+ {
+  "N° Enregistrement": "00055496",
+  "N° Titre": "TO010380",
+  "Nom et Prenom": "Vve MAHAMAT SALEH ABAKAR née AMINATA NOURAL DJINANE",
+  "Montant Annuel": "1 098 424",
+  "Montant Trimestriel": "274 606",
+  "PTO": "274 606",
+  "SE": "0",
+  "Montant Total": "274 606"
+ },
+ {
+  "N° Enregistrement": "00001659",
+  "N° Titre": "TO010442",
+  "Nom et Prenom": "Vve NGOLTOINGAR SANGA NDEM née RAGNAM DORADJI",
+  "Montant Annuel": "461 812",
+  "Montant Trimestriel": "115 453",
+  "PTO": "115 453",
+  "SE": "0",
+  "Montant Total": "115 453"
+ },
+ {
+  "N° Enregistrement": "00056574",
+  "N° Titre": "TO010607",
+  "Nom et Prenom": "Vve DEMASNAN DJIKINI née DAMRI LOUISE",
+  "Montant Annuel": "821 732",
+  "Montant Trimestriel": "205 433",
+  "PTO": "205 433",
+  "SE": "0",
+  "Montant Total": "205 433"
+ },
+ {
+  "N° Enregistrement": "00056407",
+  "N° Titre": "TO010638",
+  "Nom et Prenom": "Vve DJASRA NDORKOÏ née ASTA TAMBOULA",
+  "Montant Annuel": "590 904",
+  "Montant Trimestriel": "147 726",
+  "PTO": "147 726",
+  "SE": "88 635",
+  "Montant Total": "236 361"
+ },
+ {
+  "N° Enregistrement": "00056773",
+  "N° Titre": "TO010687",
+  "Nom et Prenom": "Vve NASSIAN NIMIR née ARRISSALA HAROUN",
+  "Montant Annuel": "629 880",
+  "Montant Trimestriel": "157 470",
+  "PTO": "157 470",
+  "SE": "0",
+  "Montant Total": "157 470"
+ },
+ {
+  "N° Enregistrement": "00056367",
+  "N° Titre": "TO010696",
+  "Nom et Prenom": "Vve DJONGO RABE née BLANDINE DJOM",
+  "Montant Annuel": "436 568",
+  "Montant Trimestriel": "109 142",
+  "PTO": "109 142",
+  "SE": "43 656",
+  "Montant Total": "152 798"
+ },
+ {
+  "N° Enregistrement": "00041903",
+  "N° Titre": "TO010726",
+  "Nom et Prenom": "Vve HAROUN DICKO née HAOUA ABOUT",
+  "Montant Annuel": "342 792",
+  "Montant Trimestriel": "85 698",
+  "PTO": "85 698",
+  "SE": "68 558",
+  "Montant Total": "154 256"
+ },
+ {
+  "N° Enregistrement": "00056714",
+  "N° Titre": "TO010741",
+  "Nom et Prenom": "Vve OUATOUROUM-DORING YEOUNA née LADJOGA LEATOA",
+  "Montant Annuel": "436 140",
+  "Montant Trimestriel": "109 035",
+  "PTO": "109 035",
+  "SE": "0",
+  "Montant Total": "109 035"
+ },
+ {
+  "N° Enregistrement": "00056714",
+  "N° Titre": "TO010741",
+  "Nom et Prenom": "Vve OUATOUROUM-DORING YEOUNA née MARIAM TRAORE",
+  "Montant Annuel": "436 140",
+  "Montant Trimestriel": "109 035",
+  "PTO": "109 035",
+  "SE": "0",
+  "Montant Total": "109 035"
+ },
+ {
+  "N° Enregistrement": "00057377",
+  "N° Titre": "TO010744",
+  "Nom et Prenom": "Vve KHADIDJA KOUBRA née HASSAN AHMAT PATCHA",
+  "Montant Annuel": "295 596",
+  "Montant Trimestriel": "73 899",
+  "PTO": "73 899",
+  "SE": "0",
+  "Montant Total": "73 899"
+ },
+ {
+  "N° Enregistrement": "00056324",
+  "N° Titre": "TO010777",
+  "Nom et Prenom": "Vve YOUSSOUF ADAM née FATIME MALIK",
+  "Montant Annuel": "1 052 660",
+  "Montant Trimestriel": "263 165",
+  "PTO": "263 165",
+  "SE": "0",
+  "Montant Total": "263 165"
+ },
+ {
+  "N° Enregistrement": "00001176",
+  "N° Titre": "TO010857",
+  "Nom et Prenom": "Vve GOTTINGAR VALERY née MANGA KOUTOURI VIRGINE",
+  "Montant Annuel": "542 752",
+  "Montant Trimestriel": "135 688",
+  "PTO": "135 688",
+  "SE": "0",
+  "Montant Total": "135 688"
+ },
+ {
+  "N° Enregistrement": "00057379",
+  "N° Titre": "TO010868",
+  "Nom et Prenom": "Vve DJEKOURBA CHARLES née MBAYIBI RUTH",
+  "Montant Annuel": "825 932",
+  "Montant Trimestriel": "206 483",
+  "PTO": "206 483",
+  "SE": "0",
+  "Montant Total": "206 483"
+ },
+ {
+  "N° Enregistrement": "00001795",
+  "N° Titre": "TO010906",
+  "Nom et Prenom": "Vve MANGARAL NGARBAROUM née NELOUMTA NGABA",
+  "Montant Annuel": "463 512",
+  "Montant Trimestriel": "115 878",
+  "PTO": "115 878",
+  "SE": "0",
+  "Montant Total": "115 878"
+ },
+ {
+  "N° Enregistrement": "00001688",
+  "N° Titre": "TO010932",
+  "Nom et Prenom": "Vve DJIMASDE MBAIOUROUM née NDOUBAYO RUTH  GADJERE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00057459",
+  "N° Titre": "TO010948",
+  "Nom et Prenom": "Vve MARABANE TOUDJIDODJE née MADJILEM HALIME",
+  "Montant Annuel": "520 260",
+  "Montant Trimestriel": "130 065",
+  "PTO": "130 065",
+  "SE": "78 039",
+  "Montant Total": "208 104"
+ },
+ {
+  "N° Enregistrement": "00057475",
+  "N° Titre": "TO010950",
+  "Nom et Prenom": "Vve KOULOU MAHAMAT TREYE née SADIE DJASSIR FADOUL",
+  "Montant Annuel": "500 940",
+  "Montant Trimestriel": "125 235",
+  "PTO": "125 235",
+  "SE": "50 094",
+  "Montant Total": "175 329"
+ },
+ {
+  "N° Enregistrement": "00057370",
+  "N° Titre": "TO010981",
+  "Nom et Prenom": "Vve MONBE DANGAR née NDOBOUI GOÏDENE",
+  "Montant Annuel": "684 340",
+  "Montant Trimestriel": "171 085",
+  "PTO": "171 085",
+  "SE": "34 216",
+  "Montant Total": "205 301"
+ },
+ {
+  "N° Enregistrement": "00057108",
+  "N° Titre": "TO010994",
+  "Nom et Prenom": "Vve HAMID ABDALLAH née NAFISSA AHMAT ADAM",
+  "Montant Annuel": "426 144",
+  "Montant Trimestriel": "106 536",
+  "PTO": "106 536",
+  "SE": "0",
+  "Montant Total": "106 536"
+ },
+ {
+  "N° Enregistrement": "00035730",
+  "N° Titre": "TO011006",
+  "Nom et Prenom": "Vve LONAI MOARO-BA née TAHELEMBEHOR",
+  "Montant Annuel": "705 840",
+  "Montant Trimestriel": "176 460",
+  "PTO": "176 460",
+  "SE": "0",
+  "Montant Total": "176 460"
+ },
+ {
+  "N° Enregistrement": "00012137",
+  "N° Titre": "TO011015",
+  "Nom et Prenom": "Vve TAMSENGAR WAITANGAR née KOUSSOU DJIMADOUM",
+  "Montant Annuel": "799 848",
+  "Montant Trimestriel": "199 962",
+  "PTO": "199 962",
+  "SE": "0",
+  "Montant Total": "199 962"
+ },
+ {
+  "N° Enregistrement": "00057639",
+  "N° Titre": "TO011094",
+  "Nom et Prenom": "Vve BESSANAN DYNDO NGUEM née FATIME NIMTA ROBSI",
+  "Montant Annuel": "984 844",
+  "Montant Trimestriel": "246 211",
+  "PTO": "246 211",
+  "SE": "98 484",
+  "Montant Total": "344 695"
+ },
+ {
+  "N° Enregistrement": "00057642",
+  "N° Titre": "TO011097",
+  "Nom et Prenom": "Vve LAOUBARA BEALOUM née NDERAM MANDEKOR",
+  "Montant Annuel": "785 400",
+  "Montant Trimestriel": "196 350",
+  "PTO": "196 350",
+  "SE": "117 810",
+  "Montant Total": "314 160"
+ },
+ {
+  "N° Enregistrement": "00057714",
+  "N° Titre": "TO011107",
+  "Nom et Prenom": "Vve DOROMON MICHEL née MADJIRAL BOUNDOU",
+  "Montant Annuel": "1 183 792",
+  "Montant Trimestriel": "295 948",
+  "PTO": "295 948",
+  "SE": "0",
+  "Montant Total": "295 948"
+ },
+ {
+  "N° Enregistrement": "00057881",
+  "N° Titre": "TO011199",
+  "Nom et Prenom": "Vve NGANGBA NDOURDOM née DANDET ANTOINETTE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00059813",
+  "N° Titre": "TO011231",
+  "Nom et Prenom": "Vve ISSAC HAROUM ABDDALLAH née TADJA FADOUL",
+  "Montant Annuel": "1 091 812",
+  "Montant Trimestriel": "272 953",
+  "PTO": "272 953",
+  "SE": "109 180",
+  "Montant Total": "382 133"
+ },
+ {
+  "N° Enregistrement": "00057994",
+  "N° Titre": "TO011262",
+  "Nom et Prenom": "Vve GONDE NEGUEMADJI née NADJALDONGAR DANDY THERESE",
+  "Montant Annuel": "952 200",
+  "Montant Trimestriel": "238 050",
+  "PTO": "238 050",
+  "SE": "0",
+  "Montant Total": "238 050"
+ },
+ {
+  "N° Enregistrement": "00055725",
+  "N° Titre": "TO011319",
+  "Nom et Prenom": "Vve KRALBAYE GOTT née MANDINGAYE MARCELINE",
+  "Montant Annuel": "583 264",
+  "Montant Trimestriel": "145 816",
+  "PTO": "145 816",
+  "SE": "29 163",
+  "Montant Total": "174 979"
+ },
+ {
+  "N° Enregistrement": "00058257",
+  "N° Titre": "TO011323",
+  "Nom et Prenom": "Vve HISSEIN OUSMANE ADAM née SAFFIA ADOUM",
+  "Montant Annuel": "713 388",
+  "Montant Trimestriel": "178 347",
+  "PTO": "178 347",
+  "SE": "0",
+  "Montant Total": "178 347"
+ },
+ {
+  "N° Enregistrement": "00058431",
+  "N° Titre": "TO011355",
+  "Nom et Prenom": "Vve RADANDI LACSALA née WANBOUIWA CELESTINE",
+  "Montant Annuel": "407 060",
+  "Montant Trimestriel": "101 765",
+  "PTO": "101 765",
+  "SE": "40 706",
+  "Montant Total": "142 471"
+ },
+ {
+  "N° Enregistrement": "00058435",
+  "N° Titre": "TO011359",
+  "Nom et Prenom": "Vve YONDENAN BOUREU née ALLASSEM DJETOMAN",
+  "Montant Annuel": "391 228",
+  "Montant Trimestriel": "97 807",
+  "PTO": "97 807",
+  "SE": "58 683",
+  "Montant Total": "156 490"
+ },
+ {
+  "N° Enregistrement": "00058254",
+  "N° Titre": "TO011364",
+  "Nom et Prenom": "Vve ADOUM MAHAMAT née OYAL REBECCA",
+  "Montant Annuel": "1 134 256",
+  "Montant Trimestriel": "283 564",
+  "PTO": "283 564",
+  "SE": "0",
+  "Montant Total": "283 564"
+ },
+ {
+  "N° Enregistrement": "00058523",
+  "N° Titre": "TO011399",
+  "Nom et Prenom": "Vve BOBAÏNTI YANHATEL WAYE née NADJILOM BRIGITTE",
+  "Montant Annuel": "494 592",
+  "Montant Trimestriel": "123 648",
+  "PTO": "123 648",
+  "SE": "49 458",
+  "Montant Total": "173 106"
+ },
+ {
+  "N° Enregistrement": "00058795",
+  "N° Titre": "TO011418",
+  "Nom et Prenom": "Vve LORABEGOTO NGARTORY née KOUTOU ELYZABETH",
+  "Montant Annuel": "669 872",
+  "Montant Trimestriel": "167 468",
+  "PTO": "167 468",
+  "SE": "33 493",
+  "Montant Total": "200 961"
+ },
+ {
+  "N° Enregistrement": "00058881",
+  "N° Titre": "TO011424",
+  "Nom et Prenom": "Vve ABDOULAYE DOUTO née TCHO MAHAMAT DOUBA ALI",
+  "Montant Annuel": "916 776",
+  "Montant Trimestriel": "229 194",
+  "PTO": "229 194",
+  "SE": "0",
+  "Montant Total": "229 194"
+ },
+ {
+  "N° Enregistrement": "00058679",
+  "N° Titre": "TO011434",
+  "Nom et Prenom": "Vve DOGUI MBAREBE née DOMAYE DENERAM CHRISTINE",
+  "Montant Annuel": "781 632",
+  "Montant Trimestriel": "195 408",
+  "PTO": "195 408",
+  "SE": "0",
+  "Montant Total": "195 408"
+ },
+ {
+  "N° Enregistrement": "00058677",
+  "N° Titre": "TO011435",
+  "Nom et Prenom": "Vve HASSANA ABBA KOURA née ZARA KONE",
+  "Montant Annuel": "523 712",
+  "Montant Trimestriel": "130 928",
+  "PTO": "130 928",
+  "SE": "0",
+  "Montant Total": "130 928"
+ },
+ {
+  "N° Enregistrement": "00058842",
+  "N° Titre": "TO011486",
+  "Nom et Prenom": "Vve DJIMADINGAR TOLBAYE née ASSANE KIYAI LUCIE",
+  "Montant Annuel": "1 198 972",
+  "Montant Trimestriel": "299 743",
+  "PTO": "299 743",
+  "SE": "0",
+  "Montant Total": "299 743"
+ },
+ {
+  "N° Enregistrement": "00001692",
+  "N° Titre": "TO011497",
+  "Nom et Prenom": "Vve MADJIMLAOU DOUMTOLOUM née TASSOUM NGASSORO",
+  "Montant Annuel": "685 584",
+  "Montant Trimestriel": "171 396",
+  "PTO": "171 396",
+  "SE": "0",
+  "Montant Total": "171 396"
+ },
+ {
+  "N° Enregistrement": "00059313",
+  "N° Titre": "TO011510",
+  "Nom et Prenom": "Vve MAHAMAT MOUKTAR DJIBRINE née AWATIF MAHAMAT TABOYE",
+  "Montant Annuel": "860 704",
+  "Montant Trimestriel": "215 176",
+  "PTO": "215 176",
+  "SE": "43 035",
+  "Montant Total": "258 211"
+ },
+ {
+  "N° Enregistrement": "00059038",
+  "N° Titre": "TO011518",
+  "Nom et Prenom": "Vve MOUSSA AL-LASS BEN ALI née FATIME SAMIRA MAHAMAT",
+  "Montant Annuel": "475 268",
+  "Montant Trimestriel": "118 817",
+  "PTO": "118 817",
+  "SE": "0",
+  "Montant Total": "118 817"
+ },
+ {
+  "N° Enregistrement": "00059062",
+  "N° Titre": "TO011532",
+  "Nom et Prenom": "Orph SANODJI ELITA tut SANODJI RODOLPHE",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "139 268",
+  "Montant Total": "139 268"
+ },
+ {
+  "N° Enregistrement": "00059144",
+  "N° Titre": "TO011570",
+  "Nom et Prenom": "Vve MAHO ANGAYE née BIBIANE NZAPA YEKE",
+  "Montant Annuel": "378 808",
+  "Montant Trimestriel": "94 702",
+  "PTO": "94 702",
+  "SE": "0",
+  "Montant Total": "94 702"
+ },
+ {
+  "N° Enregistrement": "00047608",
+  "N° Titre": "TO011646",
+  "Nom et Prenom": "Orph MAYANGAR DAVID tut SYLVIE MAYANGAR",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "293 206",
+  "Montant Total": "293 206"
+ },
+ {
+  "N° Enregistrement": "00059572",
+  "N° Titre": "TO011712",
+  "Nom et Prenom": "Vve GUIRBAYE YAMTE née NELDJI FLORENCE",
+  "Montant Annuel": "612 720",
+  "Montant Trimestriel": "153 180",
+  "PTO": "153 180",
+  "SE": "30 634",
+  "Montant Total": "183 814"
+ },
+ {
+  "N° Enregistrement": "00059594",
+  "N° Titre": "TO011756",
+  "Nom et Prenom": "Vve LONDOUL DEOULEMGOTO née GORADION ANNE",
+  "Montant Annuel": "1 173 688",
+  "Montant Trimestriel": "293 422",
+  "PTO": "293 422",
+  "SE": "0",
+  "Montant Total": "293 422"
+ },
+ {
+  "N° Enregistrement": "00059615",
+  "N° Titre": "TO011760",
+  "Nom et Prenom": "Vve FREDERIC SEDINGAR née NGUEKADJITA MIRA",
+  "Montant Annuel": "671 296",
+  "Montant Trimestriel": "167 824",
+  "PTO": "167 824",
+  "SE": "33 565",
+  "Montant Total": "201 389"
+ },
+ {
+  "N° Enregistrement": "00064913",
+  "N° Titre": "TO011770",
+  "Nom et Prenom": "Orph MODJIDINGAR OUITITO tut RAKIM DON OUITTO",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "96 600",
+  "Montant Total": "96 600"
+ },
+ {
+  "N° Enregistrement": "00018338",
+  "N° Titre": "TO011789",
+  "Nom et Prenom": "Vve AHMAT ALLATCHI née FATIME MOUSSA  HABRE",
+  "Montant Annuel": "846 768",
+  "Montant Trimestriel": "211 692",
+  "PTO": "211 692",
+  "SE": "169 356",
+  "Montant Total": "381 048"
+ },
+ {
+  "N° Enregistrement": "00059867",
+  "N° Titre": "TO011819",
+  "Nom et Prenom": "Vve NGARO MASCOTE née DJEMINDI BOLBO",
+  "Montant Annuel": "648 488",
+  "Montant Trimestriel": "162 122",
+  "PTO": "162 122",
+  "SE": "64 850",
+  "Montant Total": "226 972"
+ },
+ {
+  "N° Enregistrement": "00064294",
+  "N° Titre": "TO011830",
+  "Nom et Prenom": "Vve DJIMET MASSANDI PAUL née PIVE MADI",
+  "Montant Annuel": "1 392 696",
+  "Montant Trimestriel": "348 174",
+  "PTO": "348 174",
+  "SE": "0",
+  "Montant Total": "348 174"
+ },
+ {
+  "N° Enregistrement": "00060008",
+  "N° Titre": "TO011846",
+  "Nom et Prenom": "Vve MARABEYE DOUMDE née BEYE MOUTONGAR",
+  "Montant Annuel": "619 556",
+  "Montant Trimestriel": "154 889",
+  "PTO": "154 889",
+  "SE": "0",
+  "Montant Total": "154 889"
+ },
+ {
+  "N° Enregistrement": "00002089",
+  "N° Titre": "TO011883",
+  "Nom et Prenom": "Vve MUSTAPHA  ABAKAR KOUMBA née ZENABA DOUTOUM",
+  "Montant Annuel": "639 876",
+  "Montant Trimestriel": "159 969",
+  "PTO": "159 969",
+  "SE": "63 988",
+  "Montant Total": "223 957"
+ },
+ {
+  "N° Enregistrement": "00063038",
+  "N° Titre": "TO011922",
+  "Nom et Prenom": "Vve NGORSIA BERSING LAINA née HALIME DJACKNA",
+  "Montant Annuel": "438 456",
+  "Montant Trimestriel": "109 614",
+  "PTO": "109 614",
+  "SE": "65 766",
+  "Montant Total": "175 380"
+ },
+ {
+  "N° Enregistrement": "00054383",
+  "N° Titre": "TO011928",
+  "Nom et Prenom": "Vve NODJIDOROUM DABADE née TAHELIM KILAMTY",
+  "Montant Annuel": "1 202 256",
+  "Montant Trimestriel": "300 564",
+  "PTO": "300 564",
+  "SE": "0",
+  "Montant Total": "300 564"
+ },
+ {
+  "N° Enregistrement": "00060417",
+  "N° Titre": "TO011989",
+  "Nom et Prenom": "Vve DJERABEAL TOUDJOUM GENEVIEVE née NODJI KOUMABAYE MBAINAIDA",
+  "Montant Annuel": "398 020",
+  "Montant Trimestriel": "99 505",
+  "PTO": "99 505",
+  "SE": "0",
+  "Montant Total": "99 505"
+ },
+ {
+  "N° Enregistrement": "00069199",
+  "N° Titre": "TO011997",
+  "Nom et Prenom": "Vve GUEMADJIBAYE DOBINGAR née GARMBO ROBERTINE",
+  "Montant Annuel": "260 820",
+  "Montant Trimestriel": "65 205",
+  "PTO": "65 205",
+  "SE": "13 041",
+  "Montant Total": "78 246"
+ },
+ {
+  "N° Enregistrement": "00057417",
+  "N° Titre": "TO012064",
+  "Nom et Prenom": "Vve BOURDANNET DARI née MAIRAMA UGAINA",
+  "Montant Annuel": "474 860",
+  "Montant Trimestriel": "118 715",
+  "PTO": "118 715",
+  "SE": "23 743",
+  "Montant Total": "142 458"
+ },
+ {
+  "N° Enregistrement": "00065909",
+  "N° Titre": "TO012065",
+  "Nom et Prenom": "Vve ORONGAR NGARADJI MARCEL née ALIFA LOUISE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00035617",
+  "N° Titre": "TO012078",
+  "Nom et Prenom": "Vve MBAILAOU DJETOUNAKA née MEMNDEUR NDELKOUNDA",
+  "Montant Annuel": "651 304",
+  "Montant Trimestriel": "162 826",
+  "PTO": "162 826",
+  "SE": "0",
+  "Montant Total": "162 826"
+ },
+ {
+  "N° Enregistrement": "00063575",
+  "N° Titre": "TO012151",
+  "Nom et Prenom": "Vve BAIDI GOMDIGUE née SIGUINA YABEIDE",
+  "Montant Annuel": "993 600",
+  "Montant Trimestriel": "248 400",
+  "PTO": "248 400",
+  "SE": "0",
+  "Montant Total": "248 400"
+ },
+ {
+  "N° Enregistrement": "00063576",
+  "N° Titre": "TO012152",
+  "Nom et Prenom": "Vve NANMADJI NDADJINGAR TATOLA née MONOBORO CELESTINE",
+  "Montant Annuel": "571 320",
+  "Montant Trimestriel": "142 830",
+  "PTO": "142 830",
+  "SE": "57 132",
+  "Montant Total": "199 962"
+ },
+ {
+  "N° Enregistrement": "00064206",
+  "N° Titre": "TO012191",
+  "Nom et Prenom": "Vve DALLAH MOHAMED née JEANNETTE ZENAABA BARDIBE",
+  "Montant Annuel": "558 900",
+  "Montant Trimestriel": "139 725",
+  "PTO": "139 725",
+  "SE": "111 780",
+  "Montant Total": "251 505"
+ },
+ {
+  "N° Enregistrement": "00064072",
+  "N° Titre": "TO012195",
+  "Nom et Prenom": "Vve ZEUBOBE BOURTCHIAKBE SADOCK née BEUNYAHBE GERMAINE",
+  "Montant Annuel": "286 900",
+  "Montant Trimestriel": "71 725",
+  "PTO": "71 725",
+  "SE": "28 690",
+  "Montant Total": "100 415"
+ },
+ {
+  "N° Enregistrement": "00064244",
+  "N° Titre": "TO012241",
+  "Nom et Prenom": "Vve NDOADOUMGUE DJIMODKOSSAL née TELAL NGARASDONA",
+  "Montant Annuel": "348 244",
+  "Montant Trimestriel": "87 061",
+  "PTO": "87 061",
+  "SE": "0",
+  "Montant Total": "87 061"
+ },
+ {
+  "N° Enregistrement": "00064260",
+  "N° Titre": "TO012250",
+  "Nom et Prenom": "Vve DJIMADOUM NDIKODE née DOLAR MANGAL KELO",
+  "Montant Annuel": "425 040",
+  "Montant Trimestriel": "106 260",
+  "PTO": "106 260",
+  "SE": "0",
+  "Montant Total": "106 260"
+ },
+ {
+  "N° Enregistrement": "00064390",
+  "N° Titre": "TO012258",
+  "Nom et Prenom": "Vve NGARSEGUIM MENDO née NEPITIMBAYE LOUISE",
+  "Montant Annuel": "976 776",
+  "Montant Trimestriel": "244 194",
+  "PTO": "244 194",
+  "SE": "244 195",
+  "Montant Total": "488 389"
+ },
+ {
+  "N° Enregistrement": "00065399",
+  "N° Titre": "TO012274",
+  "Nom et Prenom": "Vve INGNANGUE MAMADOU née MINGUETA GERMAINE",
+  "Montant Annuel": "561 384",
+  "Montant Trimestriel": "140 346",
+  "PTO": "140 346",
+  "SE": "28 069",
+  "Montant Total": "168 415"
+ },
+ {
+  "N° Enregistrement": "00001798",
+  "N° Titre": "TO012300",
+  "Nom et Prenom": "Vve SODJE ZEBA née HOUSSINE YORALE",
+  "Montant Annuel": "1 083 320",
+  "Montant Trimestriel": "270 830",
+  "PTO": "270 830",
+  "SE": "0",
+  "Montant Total": "270 830"
+ },
+ {
+  "N° Enregistrement": "00065181",
+  "N° Titre": "TO012301",
+  "Nom et Prenom": "Vve SADJ AASO BENDIMA née AZE SAMTETE",
+  "Montant Annuel": "1 548 772",
+  "Montant Trimestriel": "387 193",
+  "PTO": "387 193",
+  "SE": "0",
+  "Montant Total": "387 193"
+ },
+ {
+  "N° Enregistrement": "00011300",
+  "N° Titre": "TO012303",
+  "Nom et Prenom": "Vve MADJIBAYE HORTISSA née ACHTA GOSNARD",
+  "Montant Annuel": "685 584",
+  "Montant Trimestriel": "171 396",
+  "PTO": "171 396",
+  "SE": "0",
+  "Montant Total": "171 396"
+ },
+ {
+  "N° Enregistrement": "00065117",
+  "N° Titre": "TO012314",
+  "Nom et Prenom": "Vve MADJITAH MOGUIDIMBAYE née NELEM DJEDUBUM SYLVIE",
+  "Montant Annuel": "571 320",
+  "Montant Trimestriel": "142 830",
+  "PTO": "142 830",
+  "SE": "57 132",
+  "Montant Total": "199 962"
+ },
+ {
+  "N° Enregistrement": "00065159",
+  "N° Titre": "TO012350",
+  "Nom et Prenom": "Vve SALIHOU RABE née BOUCHOURA ALI AGUID",
+  "Montant Annuel": "462 852",
+  "Montant Trimestriel": "115 713",
+  "PTO": "115 713",
+  "SE": "0",
+  "Montant Total": "115 713"
+ },
+ {
+  "N° Enregistrement": "00069389",
+  "N° Titre": "TO012367",
+  "Nom et Prenom": "Vve ADOUM MAHAMAT MOUSSA née SADIE AHMADAYE",
+  "Montant Annuel": "573 188",
+  "Montant Trimestriel": "143 297",
+  "PTO": "143 297",
+  "SE": "57 318",
+  "Montant Total": "200 615"
+ },
+ {
+  "N° Enregistrement": "00065314",
+  "N° Titre": "TO012398",
+  "Nom et Prenom": "Vve MAMADOU SOUDO née KAMNDA RACHEL",
+  "Montant Annuel": "662 400",
+  "Montant Trimestriel": "165 600",
+  "PTO": "165 600",
+  "SE": "0",
+  "Montant Total": "165 600"
+ },
+ {
+  "N° Enregistrement": "00065582",
+  "N° Titre": "TO012438",
+  "Nom et Prenom": "Vve BAYE DJIBRINE née MAI HOUA",
+  "Montant Annuel": "760 720",
+  "Montant Trimestriel": "190 180",
+  "PTO": "190 180",
+  "SE": "114 111",
+  "Montant Total": "304 291"
+ },
+ {
+  "N° Enregistrement": "00065873",
+  "N° Titre": "TO012481",
+  "Nom et Prenom": "Vve DAOUDOU GOOD NESTOR née MAKODJIBEYE CELESTINE MBAIBE",
+  "Montant Annuel": "583 740",
+  "Montant Trimestriel": "145 935",
+  "PTO": "145 935",
+  "SE": "116 748",
+  "Montant Total": "262 683"
+ },
+ {
+  "N° Enregistrement": "00020186",
+  "N° Titre": "TO012498",
+  "Nom et Prenom": "Vve MAYANGUE KANADOUM née NELKEM DJIRAINGUE",
+  "Montant Annuel": "582 084",
+  "Montant Trimestriel": "145 521",
+  "PTO": "145 521",
+  "SE": "0",
+  "Montant Total": "145 521"
+ },
+ {
+  "N° Enregistrement": "00066123",
+  "N° Titre": "TO012535",
+  "Nom et Prenom": "Vve DOUGOUS NGARO GOTKAHAR née TITIRANAN BOULO",
+  "Montant Annuel": "1 030 032",
+  "Montant Trimestriel": "257 508",
+  "PTO": "257 508",
+  "SE": "0",
+  "Montant Total": "257 508"
+ },
+ {
+  "N° Enregistrement": "00066165",
+  "N° Titre": "TO012551",
+  "Nom et Prenom": "Vve BLOTOYOUM KOUMBRAÏT née NDOUTOMBA TEKOUM",
+  "Montant Annuel": "991 404",
+  "Montant Trimestriel": "247 851",
+  "PTO": "247 851",
+  "SE": "0",
+  "Montant Total": "247 851"
+ },
+ {
+  "N° Enregistrement": "00066171",
+  "N° Titre": "TO012552",
+  "Nom et Prenom": "Vve NGARMORO NANINGAR née CHILAR ODIL",
+  "Montant Annuel": "659 980",
+  "Montant Trimestriel": "164 995",
+  "PTO": "164 995",
+  "SE": "132 000",
+  "Montant Total": "296 995"
+ },
+ {
+  "N° Enregistrement": "00066604",
+  "N° Titre": "TO012642",
+  "Nom et Prenom": "Vve KOLANDI TABOUL née MAI DIMANCHE",
+  "Montant Annuel": "1 030 032",
+  "Montant Trimestriel": "257 508",
+  "PTO": "257 508",
+  "SE": "51 501",
+  "Montant Total": "309 009"
+ },
+ {
+  "N° Enregistrement": "00066591",
+  "N° Titre": "TO012651",
+  "Nom et Prenom": "Vve MALLAH WALLOUH YAKKEMA née MBAKAYA GEOGETTE",
+  "Montant Annuel": "1 392 592",
+  "Montant Trimestriel": "348 148",
+  "PTO": "348 148",
+  "SE": "0",
+  "Montant Total": "348 148"
+ },
+ {
+  "N° Enregistrement": "00066635",
+  "N° Titre": "TO012654",
+  "Nom et Prenom": "Vve DOL DOFOND ETIENNE née REMADJI GAMI",
+  "Montant Annuel": "478 544",
+  "Montant Trimestriel": "119 636",
+  "PTO": "119 636",
+  "SE": "0",
+  "Montant Total": "119 636"
+ },
+ {
+  "N° Enregistrement": "00066635",
+  "N° Titre": "TO012654",
+  "Nom et Prenom": "Vve DOL DOFOND ETIENNE née TOGOMADJIE MELAMIE",
+  "Montant Annuel": "478 544",
+  "Montant Trimestriel": "119 636",
+  "PTO": "119 636",
+  "SE": "47 854",
+  "Montant Total": "167 490"
+ },
+ {
+  "N° Enregistrement": "00066989",
+  "N° Titre": "TO012734",
+  "Nom et Prenom": "Vve LOMIAN REOUYO née DORKEMLAR EURICE",
+  "Montant Annuel": "794 880",
+  "Montant Trimestriel": "198 720",
+  "PTO": "198 720",
+  "SE": "119 232",
+  "Montant Total": "317 952"
+ },
+ {
+  "N° Enregistrement": "00067006",
+  "N° Titre": "TO012753",
+  "Nom et Prenom": "Vve DIMOUYA PAZIMI née SODJE FERBOBE",
+  "Montant Annuel": "742 716",
+  "Montant Trimestriel": "185 679",
+  "PTO": "185 679",
+  "SE": "0",
+  "Montant Total": "185 679"
+ },
+ {
+  "N° Enregistrement": "00066993",
+  "N° Titre": "TO012768",
+  "Nom et Prenom": "Vve MBAISSIBE DENENODJI née ADINAN IBRAHIM",
+  "Montant Annuel": "576 840",
+  "Montant Trimestriel": "144 210",
+  "PTO": "144 210",
+  "SE": "0",
+  "Montant Total": "144 210"
+ },
+ {
+  "N° Enregistrement": "00067003",
+  "N° Titre": "TO012826",
+  "Nom et Prenom": "Vve NODJIMONYOUM DOMET née NODJOUMGOTO NDOUNDO",
+  "Montant Annuel": "1 211 492",
+  "Montant Trimestriel": "302 873",
+  "PTO": "302 873",
+  "SE": "0",
+  "Montant Total": "302 873"
+ },
+ {
+  "N° Enregistrement": "00067443",
+  "N° Titre": "TO012897",
+  "Nom et Prenom": "Vve NDOB NGARO NGAB née NDIMADJE TILANANTE",
+  "Montant Annuel": "959 960",
+  "Montant Trimestriel": "239 990",
+  "PTO": "239 990",
+  "SE": "95 996",
+  "Montant Total": "335 986"
+ },
+ {
+  "N° Enregistrement": "00067447",
+  "N° Titre": "TO012900",
+  "Nom et Prenom": "Vve PALLAYE GONG FING née SAMBA ALBERTINE",
+  "Montant Annuel": "476 928",
+  "Montant Trimestriel": "119 232",
+  "PTO": "119 232",
+  "SE": "23 846",
+  "Montant Total": "143 078"
+ },
+ {
+  "N° Enregistrement": "00067486",
+  "N° Titre": "TO012911",
+  "Nom et Prenom": "Vve DJONINMADJI HALNDYAL née MORNON MADELEINE",
+  "Montant Annuel": "466 580",
+  "Montant Trimestriel": "116 645",
+  "PTO": "116 645",
+  "SE": "0",
+  "Montant Total": "116 645"
+ },
+ {
+  "N° Enregistrement": "00001814",
+  "N° Titre": "TO012922",
+  "Nom et Prenom": "Vve KANNE GAI GOUAMY née ADOUM EMILIE",
+  "Montant Annuel": "582 744",
+  "Montant Trimestriel": "145 686",
+  "PTO": "145 686",
+  "SE": "0",
+  "Montant Total": "145 686"
+ },
+ {
+  "N° Enregistrement": "00067163",
+  "N° Titre": "TO012975",
+  "Nom et Prenom": "Vve TOGOI SOUGUI ATAMANE née DAWI ADOUM YOUSSOUBO",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "23 184",
+  "Montant Total": "83 184"
+ },
+ {
+  "N° Enregistrement": "00067678",
+  "N° Titre": "TO013029",
+  "Nom et Prenom": "Vve DAMRO NDOUBANODJI née NADJILA MBAIBE",
+  "Montant Annuel": "712 780",
+  "Montant Trimestriel": "178 195",
+  "PTO": "178 195",
+  "SE": "0",
+  "Montant Total": "178 195"
+ },
+ {
+  "N° Enregistrement": "00067463",
+  "N° Titre": "TO013030",
+  "Nom et Prenom": "Vve SANGUEBE LAKOULMIA née NEKOUANODJI KOUMDE",
+  "Montant Annuel": "1 225 008",
+  "Montant Trimestriel": "306 252",
+  "PTO": "306 252",
+  "SE": "61 250",
+  "Montant Total": "367 502"
+ },
+ {
+  "N° Enregistrement": "00067470",
+  "N° Titre": "TO013052",
+  "Nom et Prenom": "Vve ZAKARIA ADOUM née ZARA MBODOU",
+  "Montant Annuel": "1 531 800",
+  "Montant Trimestriel": "382 950",
+  "PTO": "382 950",
+  "SE": "0",
+  "Montant Total": "382 950"
+ },
+ {
+  "N° Enregistrement": "00067528",
+  "N° Titre": "TO013074",
+  "Nom et Prenom": "Vve AYA NDOR née AMINE AMBOUNAN",
+  "Montant Annuel": "870 376",
+  "Montant Trimestriel": "217 594",
+  "PTO": "217 594",
+  "SE": "0",
+  "Montant Total": "217 594"
+ },
+ {
+  "N° Enregistrement": "00060429",
+  "N° Titre": "TO013089",
+  "Nom et Prenom": "Vve MODOBE MOIDOTHE NDJEMEUNRO née NDAYO MONIQUE",
+  "Montant Annuel": "431 968",
+  "Montant Trimestriel": "107 992",
+  "PTO": "107 992",
+  "SE": "43 196",
+  "Montant Total": "151 188"
+ },
+ {
+  "N° Enregistrement": "00001985",
+  "N° Titre": "TO013091",
+  "Nom et Prenom": "Vve NADOUMABE  YAMADJITA née MAYOUMBILA HELENE",
+  "Montant Annuel": "343 028",
+  "Montant Trimestriel": "85 757",
+  "PTO": "85 757",
+  "SE": "0",
+  "Montant Total": "85 757"
+ },
+ {
+  "N° Enregistrement": "00069078",
+  "N° Titre": "TO013103",
+  "Nom et Prenom": "Vve MAHAMAT HABIB DOUTOUM née RAOUDA MAHAMATSALEH",
+  "Montant Annuel": "1 815 188",
+  "Montant Trimestriel": "453 797",
+  "PTO": "453 797",
+  "SE": "90 759",
+  "Montant Total": "544 556"
+ },
+ {
+  "N° Enregistrement": "00001385",
+  "N° Titre": "TO013163",
+  "Nom et Prenom": "Vve YOUSSOUF DAHAB MAHAMAT née MARIAM ABDOULAYE ADAM",
+  "Montant Annuel": "931 500",
+  "Montant Trimestriel": "232 875",
+  "PTO": "232 875",
+  "SE": "0",
+  "Montant Total": "232 875"
+ },
+ {
+  "N° Enregistrement": "00054894",
+  "N° Titre": "TO013184",
+  "Nom et Prenom": "Vve ADJOUGOULTA KOBOY DEREP née MAHAMAT VEALETO",
+  "Montant Annuel": "836 476",
+  "Montant Trimestriel": "209 119",
+  "PTO": "209 119",
+  "SE": "0",
+  "Montant Total": "209 119"
+ },
+ {
+  "N° Enregistrement": "00067814",
+  "N° Titre": "TO013239",
+  "Nom et Prenom": "Vve NANBATINGAR DIRANGAR MBELTA née MOGUIAL JACQUELINE",
+  "Montant Annuel": "504 740",
+  "Montant Trimestriel": "126 185",
+  "PTO": "126 185",
+  "SE": "0",
+  "Montant Total": "126 185"
+ },
+ {
+  "N° Enregistrement": "00058077",
+  "N° Titre": "TO013246",
+  "Nom et Prenom": "Vve BITINAN PANINGAR MADJIKON MBOGUE née MBADOUBOU MORAL DJAINTA",
+  "Montant Annuel": "901 564",
+  "Montant Trimestriel": "225 391",
+  "PTO": "225 391",
+  "SE": "0",
+  "Montant Total": "225 391"
+ },
+ {
+  "N° Enregistrement": "00057183",
+  "N° Titre": "TO013248",
+  "Nom et Prenom": "Vve MIAMBE  PASSEM née KHADIDJA NGUELBEI",
+  "Montant Annuel": "1 048 800",
+  "Montant Trimestriel": "262 200",
+  "PTO": "262 200",
+  "SE": "0",
+  "Montant Total": "262 200"
+ },
+ {
+  "N° Enregistrement": "00057944",
+  "N° Titre": "TO013309",
+  "Nom et Prenom": "Vve DJADIDE NANDOGNGAR née ALAODJITA ADELINE",
+  "Montant Annuel": "872 160",
+  "Montant Trimestriel": "218 040",
+  "PTO": "218 040",
+  "SE": "0",
+  "Montant Total": "218 040"
+ },
+ {
+  "N° Enregistrement": "00055221",
+  "N° Titre": "TO013312",
+  "Nom et Prenom": "Vve MADJIDANGUI DJAW née DENEBETE VERONIQUE",
+  "Montant Annuel": "447 120",
+  "Montant Trimestriel": "111 780",
+  "PTO": "111 780",
+  "SE": "44 712",
+  "Montant Total": "156 492"
+ },
+ {
+  "N° Enregistrement": "00068672",
+  "N° Titre": "TO013314",
+  "Nom et Prenom": "Vve ZARA MAHAMAT KHER née MOUSSA BOUKARI",
+  "Montant Annuel": "391 228",
+  "Montant Trimestriel": "97 807",
+  "PTO": "97 807",
+  "SE": "0",
+  "Montant Total": "97 807"
+ },
+ {
+  "N° Enregistrement": "00068400",
+  "N° Titre": "TO013472",
+  "Nom et Prenom": "Vve DIDJANTANGUE MODALNGAR née NDOUERAM MICHELINE",
+  "Montant Annuel": "329 648",
+  "Montant Trimestriel": "82 412",
+  "PTO": "82 412",
+  "SE": "32 964",
+  "Montant Total": "115 376"
+ },
+ {
+  "N° Enregistrement": "00042613",
+  "N° Titre": "TO013532",
+  "Nom et Prenom": "Vve ATTAMAR AHMAT MARYOUD née HALIMATA MAHAMAT",
+  "Montant Annuel": "895 344",
+  "Montant Trimestriel": "223 836",
+  "PTO": "223 836",
+  "SE": "0",
+  "Montant Total": "223 836"
+ },
+ {
+  "N° Enregistrement": "00055922",
+  "N° Titre": "TO013538",
+  "Nom et Prenom": "Vve LONDONG  TCHANGLANG née DJIFIRA DAOUDA",
+  "Montant Annuel": "576 700",
+  "Montant Trimestriel": "144 175",
+  "PTO": "144 175",
+  "SE": "86 505",
+  "Montant Total": "230 680"
+ },
+ {
+  "N° Enregistrement": "00001809",
+  "N° Titre": "TO013541",
+  "Nom et Prenom": "Vve MADJIMBANG JOSEPH née MARIE GON",
+  "Montant Annuel": "943 920",
+  "Montant Trimestriel": "235 980",
+  "PTO": "235 980",
+  "SE": "0",
+  "Montant Total": "235 980"
+ },
+ {
+  "N° Enregistrement": "00068504",
+  "N° Titre": "TO013554",
+  "Nom et Prenom": "Vve DJERISBE DEURKOUMAYE née MBAIBE NEREGLAR",
+  "Montant Annuel": "1 053 112",
+  "Montant Trimestriel": "263 278",
+  "PTO": "263 278",
+  "SE": "210 624",
+  "Montant Total": "473 902"
+ },
+ {
+  "N° Enregistrement": "00068509",
+  "N° Titre": "TO013558",
+  "Nom et Prenom": "Vve NADJIMBAYE NGONN LE MOUSSA née GUELMBAYE CHRISTINE",
+  "Montant Annuel": "398 480",
+  "Montant Trimestriel": "99 620",
+  "PTO": "99 620",
+  "SE": "0",
+  "Montant Total": "99 620"
+ },
+ {
+  "N° Enregistrement": "00068671",
+  "N° Titre": "TO013574",
+  "Nom et Prenom": "Vve MAYANANE NASSARMADJE née TEMYAN TARYAM NARAMON",
+  "Montant Annuel": "976 000",
+  "Montant Trimestriel": "244 000",
+  "PTO": "244 000",
+  "SE": "48 801",
+  "Montant Total": "292 801"
+ },
+ {
+  "N° Enregistrement": "00068705",
+  "N° Titre": "TO013593",
+  "Nom et Prenom": "Vve ASSANE DJIBIA OUSMANE née ASSIAME OUSMANE",
+  "Montant Annuel": "455 400",
+  "Montant Trimestriel": "113 850",
+  "PTO": "113 850",
+  "SE": "22 770",
+  "Montant Total": "136 620"
+ },
+ {
+  "N° Enregistrement": "00001267",
+  "N° Titre": "TO013645",
+  "Nom et Prenom": "Vve KESSELY NGARHITA née MAIMOUNA NAIBENE",
+  "Montant Annuel": "877 264",
+  "Montant Trimestriel": "219 316",
+  "PTO": "219 316",
+  "SE": "0",
+  "Montant Total": "219 316"
+ },
+ {
+  "N° Enregistrement": "00055519",
+  "N° Titre": "TO013670",
+  "Nom et Prenom": "Vve NGNONDIL SIBAI née MOINONON NGAKOUTOU",
+  "Montant Annuel": "814 576",
+  "Montant Trimestriel": "203 644",
+  "PTO": "203 644",
+  "SE": "0",
+  "Montant Total": "203 644"
+ },
+ {
+  "N° Enregistrement": "00068860",
+  "N° Titre": "TO013687",
+  "Nom et Prenom": "Vve ABOUBAKAR OURDA née KIMALA BANY",
+  "Montant Annuel": "1 129 700",
+  "Montant Trimestriel": "282 425",
+  "PTO": "282 425",
+  "SE": "0",
+  "Montant Total": "282 425"
+ },
+ {
+  "N° Enregistrement": "00068877",
+  "N° Titre": "TO013697",
+  "Nom et Prenom": "Vve DAKEOUDION NGANGMIAN née DEONG MBERDE",
+  "Montant Annuel": "1 186 800",
+  "Montant Trimestriel": "296 700",
+  "PTO": "296 700",
+  "SE": "0",
+  "Montant Total": "296 700"
+ },
+ {
+  "N° Enregistrement": "00068884",
+  "N° Titre": "TO013703",
+  "Nom et Prenom": "Vve CLAUTIDE NDOH née MAIMIAN CESAIRE",
+  "Montant Annuel": "282 348",
+  "Montant Trimestriel": "70 587",
+  "PTO": "70 587",
+  "SE": "0",
+  "Montant Total": "70 587"
+ },
+ {
+  "N° Enregistrement": "00068905",
+  "N° Titre": "TO013720",
+  "Nom et Prenom": "Vve MALLOUM GLOMNA née MARIE KONKASSOU",
+  "Montant Annuel": "759 000",
+  "Montant Trimestriel": "189 750",
+  "PTO": "189 750",
+  "SE": "0",
+  "Montant Total": "189 750"
+ },
+ {
+  "N° Enregistrement": "00068911",
+  "N° Titre": "TO013726",
+  "Nom et Prenom": "Vve MBERBE NADLAOU née TARMADJIBEAL MARIE CLAIR",
+  "Montant Annuel": "686 384",
+  "Montant Trimestriel": "171 596",
+  "PTO": "171 596",
+  "SE": "0",
+  "Montant Total": "171 596"
+ },
+ {
+  "N° Enregistrement": "00069055",
+  "N° Titre": "TO013842",
+  "Nom et Prenom": "Vve ABAYA ABDRAMANE née FATIME MAHAMAT",
+  "Montant Annuel": "1 048 800",
+  "Montant Trimestriel": "262 200",
+  "PTO": "262 200",
+  "SE": "0",
+  "Montant Total": "262 200"
+ },
+ {
+  "N° Enregistrement": "00069323",
+  "N° Titre": "TO013976",
+  "Nom et Prenom": "Vve NGUERINDJIBAYE TRAINGUEBE née MAIMOUNA RONELGAM",
+  "Montant Annuel": "756 580",
+  "Montant Trimestriel": "189 145",
+  "PTO": "189 145",
+  "SE": "75 660",
+  "Montant Total": "264 805"
+ },
+ {
+  "N° Enregistrement": "00069324",
+  "N° Titre": "TO013977",
+  "Nom et Prenom": "Vve ANOU MARCEL née FOULDA FALLAH",
+  "Montant Annuel": "1 251 320",
+  "Montant Trimestriel": "312 830",
+  "PTO": "312 830",
+  "SE": "0",
+  "Montant Total": "312 830"
+ },
+ {
+  "N° Enregistrement": "00048515",
+  "N° Titre": "TO014075",
+  "Nom et Prenom": "Vve MBAINAISSEM REOU née NOUDIKOUAM BAYE MOGONA",
+  "Montant Annuel": "757 728",
+  "Montant Trimestriel": "189 432",
+  "PTO": "189 432",
+  "SE": "0",
+  "Montant Total": "189 432"
+ },
+ {
+  "N° Enregistrement": "00069444",
+  "N° Titre": "TO014083",
+  "Nom et Prenom": "Vve MBAIGUEDEM MBAIBERI née MAOUNDOKADJI MONGBE",
+  "Montant Annuel": "437 800",
+  "Montant Trimestriel": "109 450",
+  "PTO": "109 450",
+  "SE": "43 782",
+  "Montant Total": "153 232"
+ },
+ {
+  "N° Enregistrement": "00069450",
+  "N° Titre": "TO014087",
+  "Nom et Prenom": "Vve MBAINDODJIMV NDJODJANG née NAMBEYE CHRISTINE",
+  "Montant Annuel": "739 180",
+  "Montant Trimestriel": "184 795",
+  "PTO": "184 795",
+  "SE": "0",
+  "Montant Total": "184 795"
+ },
+ {
+  "N° Enregistrement": "00001287",
+  "N° Titre": "TO014162",
+  "Nom et Prenom": "Vve DJIMADOUM ABDOUL  NGAKOUTOU née LELMBAYE NGONTODINGAM",
+  "Montant Annuel": "566 564",
+  "Montant Trimestriel": "141 641",
+  "PTO": "141 641",
+  "SE": "0",
+  "Montant Total": "141 641"
+ },
+ {
+  "N° Enregistrement": "00069834",
+  "N° Titre": "TO014323",
+  "Nom et Prenom": "Vve OUMAR NENE TASSI née ASSIAM DEMTITA",
+  "Montant Annuel": "1 271 500",
+  "Montant Trimestriel": "317 875",
+  "PTO": "317 875",
+  "SE": "127 150",
+  "Montant Total": "445 025"
+ },
+ {
+  "N° Enregistrement": "00069933",
+  "N° Titre": "TO014359",
+  "Nom et Prenom": "Vve OUTMAN OUMAR née ASSIA OUTMAN RIMA",
+  "Montant Annuel": "395 720",
+  "Montant Trimestriel": "98 930",
+  "PTO": "98 930",
+  "SE": "79 140",
+  "Montant Total": "178 070"
+ },
+ {
+  "N° Enregistrement": "00069943",
+  "N° Titre": "TO014373",
+  "Nom et Prenom": "Vve MAHAMAT DJARMA AHMAT née AL FAIDE ADOUM",
+  "Montant Annuel": "684 652",
+  "Montant Trimestriel": "171 163",
+  "PTO": "171 163",
+  "SE": "102 699",
+  "Montant Total": "273 862"
+ },
+ {
+  "N° Enregistrement": "00069996",
+  "N° Titre": "TO014397",
+  "Nom et Prenom": "Vve AHMAT SALEH AHMAT née SAADA ISSAKA",
+  "Montant Annuel": "1 065 020",
+  "Montant Trimestriel": "266 255",
+  "PTO": "266 255",
+  "SE": "0",
+  "Montant Total": "266 255"
+ },
+ {
+  "N° Enregistrement": "00069996",
+  "N° Titre": "TO014397",
+  "Nom et Prenom": "Orph AHMAT SALEH AHMAT tut MAHAMAT ALHADJI SALEH",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "53 250",
+  "Montant Total": "53 250"
+ },
+ {
+  "N° Enregistrement": "00070128",
+  "N° Titre": "TO014475",
+  "Nom et Prenom": "Vve GASSONDE WAKAG WADAR née DJIMASBE EDITH",
+  "Montant Annuel": "761 760",
+  "Montant Trimestriel": "190 440",
+  "PTO": "190 440",
+  "SE": "0",
+  "Montant Total": "190 440"
+ },
+ {
+  "N° Enregistrement": "00069848",
+  "N° Titre": "TO014484",
+  "Nom et Prenom": "Vve KOUMADOUMADJI ORMADY née KOUMGOTOUM KOUMALBAYE",
+  "Montant Annuel": "1 192 320",
+  "Montant Trimestriel": "298 080",
+  "PTO": "298 080",
+  "SE": "238 464",
+  "Montant Total": "536 544"
+ },
+ {
+  "N° Enregistrement": "00069850",
+  "N° Titre": "TO014487",
+  "Nom et Prenom": "Vve MOUSSA DJIMTA née DJIMSOLKAM NDABO",
+  "Montant Annuel": "1 132 704",
+  "Montant Trimestriel": "283 176",
+  "PTO": "283 176",
+  "SE": "0",
+  "Montant Total": "283 176"
+ },
+ {
+  "N° Enregistrement": "00070158",
+  "N° Titre": "TO014488",
+  "Nom et Prenom": "Vve IBRAHIM DAGAI née HAWA CHIDI",
+  "Montant Annuel": "1 291 680",
+  "Montant Trimestriel": "322 920",
+  "PTO": "322 920",
+  "SE": "258 336",
+  "Montant Total": "581 256"
+ },
+ {
+  "N° Enregistrement": "00070279",
+  "N° Titre": "TO014566",
+  "Nom et Prenom": "Vve HOUMZEDE PIERRE née HALIME  DANGDAI",
+  "Montant Annuel": "633 420",
+  "Montant Trimestriel": "158 355",
+  "PTO": "158 355",
+  "SE": "63 342",
+  "Montant Total": "221 697"
+ },
+ {
+  "N° Enregistrement": "00070372",
+  "N° Titre": "TO014632",
+  "Nom et Prenom": "Vve LABNA WAIDOU FLORENT née SALOME ATCHOLUMGAYE",
+  "Montant Annuel": "916 380",
+  "Montant Trimestriel": "229 095",
+  "PTO": "229 095",
+  "SE": "137 457",
+  "Montant Total": "366 552"
+ },
+ {
+  "N° Enregistrement": "00070395",
+  "N° Titre": "TO014653",
+  "Nom et Prenom": "Vve ELISEE BENA née MARIAM ADAMOU",
+  "Montant Annuel": "900 304",
+  "Montant Trimestriel": "225 076",
+  "PTO": "225 076",
+  "SE": "135 045",
+  "Montant Total": "360 121"
+ },
+ {
+  "N° Enregistrement": "00068992",
+  "N° Titre": "TO014671",
+  "Nom et Prenom": "Vve MARBA MEUNDEUNG née MONDOH MBAYE",
+  "Montant Annuel": "807 300",
+  "Montant Trimestriel": "201 825",
+  "PTO": "201 825",
+  "SE": "0",
+  "Montant Total": "201 825"
+ },
+ {
+  "N° Enregistrement": "00070417",
+  "N° Titre": "TO014672",
+  "Nom et Prenom": "Vve ALKHALI SALEH née ASSIA  ABBO",
+  "Montant Annuel": "835 616",
+  "Montant Trimestriel": "208 904",
+  "PTO": "208 904",
+  "SE": "0",
+  "Montant Total": "208 904"
+ },
+ {
+  "N° Enregistrement": "00070565",
+  "N° Titre": "TO014750",
+  "Nom et Prenom": "Vve ABA DJOUASSAB KOI née DJOUMA BRAO",
+  "Montant Annuel": "1 516 484",
+  "Montant Trimestriel": "379 121",
+  "PTO": "379 121",
+  "SE": "0",
+  "Montant Total": "379 121"
+ },
+ {
+  "N° Enregistrement": "00069155",
+  "N° Titre": "TO014809",
+  "Nom et Prenom": "Vve GANGDONGAR BADE NGADONGO née DENEASSOUM BALIMBA",
+  "Montant Annuel": "612 968",
+  "Montant Trimestriel": "153 242",
+  "PTO": "153 242",
+  "SE": "0",
+  "Montant Total": "153 242"
+ },
+ {
+  "N° Enregistrement": "00066995",
+  "N° Titre": "TO014813",
+  "Nom et Prenom": "Vve BASSOU  RAKIS SINGA née ADOUMEYE CLARISSE MISTOL",
+  "Montant Annuel": "804 816",
+  "Montant Trimestriel": "201 204",
+  "PTO": "201 204",
+  "SE": "0",
+  "Montant Total": "201 204"
+ },
+ {
+  "N° Enregistrement": "00001946",
+  "N° Titre": "TO014839",
+  "Nom et Prenom": "Vve MBAIONG MALLOUM ELOI née DOUBANGAR RONEL",
+  "Montant Annuel": "1 101 616",
+  "Montant Trimestriel": "275 404",
+  "PTO": "275 404",
+  "SE": "0",
+  "Montant Total": "275 404"
+ },
+ {
+  "N° Enregistrement": "00070699",
+  "N° Titre": "TO014862",
+  "Nom et Prenom": "Vve BEMBAYE LEYKIM née DENENODJI NATIBE",
+  "Montant Annuel": "538 456",
+  "Montant Trimestriel": "134 614",
+  "PTO": "134 614",
+  "SE": "107 690",
+  "Montant Total": "242 304"
+ },
+ {
+  "N° Enregistrement": "00070719",
+  "N° Titre": "TO014880",
+  "Nom et Prenom": "Vve DAHANDE BALME née GAOUA AIGAELLE",
+  "Montant Annuel": "330 168",
+  "Montant Trimestriel": "82 542",
+  "PTO": "82 542",
+  "SE": "49 527",
+  "Montant Total": "132 069"
+ },
+ {
+  "N° Enregistrement": "00070726",
+  "N° Titre": "TO014887",
+  "Nom et Prenom": "Vve NGARKIRA RONELTOBAYE née ALLAYAM CHRISTINE",
+  "Montant Annuel": "1 099 172",
+  "Montant Trimestriel": "274 793",
+  "PTO": "274 793",
+  "SE": "109 918",
+  "Montant Total": "384 711"
+ },
+ {
+  "N° Enregistrement": "00070729",
+  "N° Titre": "TO014890",
+  "Nom et Prenom": "Vve BENAIBEYE DJENARE née TOULOU VERONIQUE",
+  "Montant Annuel": "883 200",
+  "Montant Trimestriel": "220 800",
+  "PTO": "220 800",
+  "SE": "132 480",
+  "Montant Total": "353 280"
+ },
+ {
+  "N° Enregistrement": "00001573",
+  "N° Titre": "TO014902",
+  "Nom et Prenom": "Vve MAHAMAT SALEH AMINE née ZAHRA BIREME",
+  "Montant Annuel": "943 920",
+  "Montant Trimestriel": "235 980",
+  "PTO": "235 980",
+  "SE": "0",
+  "Montant Total": "235 980"
+ },
+ {
+  "N° Enregistrement": "00070655",
+  "N° Titre": "TO015148",
+  "Nom et Prenom": "Vve NINGATOLOUM GASTON née YOGANGUOIM LOUISE",
+  "Montant Annuel": "486 864",
+  "Montant Trimestriel": "121 716",
+  "PTO": "121 716",
+  "SE": "121 715",
+  "Montant Total": "243 431"
+ },
+ {
+  "N° Enregistrement": "00071152",
+  "N° Titre": "TO015155",
+  "Nom et Prenom": "Vve TADAY PORTOLOUM née LARNODJI AUGUSTINE",
+  "Montant Annuel": "1 512 652",
+  "Montant Trimestriel": "378 163",
+  "PTO": "378 163",
+  "SE": "0",
+  "Montant Total": "378 163"
+ },
+ {
+  "N° Enregistrement": "00070658",
+  "N° Titre": "TO015172",
+  "Nom et Prenom": "Vve BELNAN BEKOINGAR née RASSEM NANGUE",
+  "Montant Annuel": "897 580",
+  "Montant Trimestriel": "224 395",
+  "PTO": "224 395",
+  "SE": "224 390",
+  "Montant Total": "448 785"
+ },
+ {
+  "N° Enregistrement": "00071335",
+  "N° Titre": "TO015267",
+  "Nom et Prenom": "Vve KOSSINGAR NAHUM DEGOTO née NELOUMTA MODESTINE",
+  "Montant Annuel": "1 006 020",
+  "Montant Trimestriel": "251 505",
+  "PTO": "251 505",
+  "SE": "50 301",
+  "Montant Total": "301 806"
+ },
+ {
+  "N° Enregistrement": "00071341",
+  "N° Titre": "TO015273",
+  "Nom et Prenom": "Vve MAHAMAT DJOMOUR MOUKTAR née HADJE HABIBA KHALIL",
+  "Montant Annuel": "888 444",
+  "Montant Trimestriel": "222 111",
+  "PTO": "222 111",
+  "SE": "133 266",
+  "Montant Total": "355 377"
+ },
+ {
+  "N° Enregistrement": "00071428",
+  "N° Titre": "TO015338",
+  "Nom et Prenom": "Vve MBAIADJIM DJENIA née NEKARNOUDJI KETCHIA",
+  "Montant Annuel": "915 068",
+  "Montant Trimestriel": "228 767",
+  "PTO": "228 767",
+  "SE": "183 016",
+  "Montant Total": "411 783"
+ },
+ {
+  "N° Enregistrement": "00071507",
+  "N° Titre": "TO015420",
+  "Nom et Prenom": "Vve DJAGDJING NGAINA née ASTA PAULINE",
+  "Montant Annuel": "565 108",
+  "Montant Trimestriel": "141 277",
+  "PTO": "141 277",
+  "SE": "84 765",
+  "Montant Total": "226 042"
+ },
+ {
+  "N° Enregistrement": "00071728",
+  "N° Titre": "TO015587",
+  "Nom et Prenom": "Vve MAHAMAT SALEH CHEKHOU née HABSITA ABAKAR",
+  "Montant Annuel": "499 424",
+  "Montant Trimestriel": "124 856",
+  "PTO": "124 856",
+  "SE": "74 913",
+  "Montant Total": "199 769"
+ },
+ {
+  "N° Enregistrement": "00071732",
+  "N° Titre": "TO015590",
+  "Nom et Prenom": "Vve STELLA GOUMBO née ASSANE FREDERIC",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00071875",
+  "N° Titre": "TO015710",
+  "Nom et Prenom": "Vve TAMAYA JEAN née DERRY GOTOBE FLORENCE",
+  "Montant Annuel": "681 028",
+  "Montant Trimestriel": "170 257",
+  "PTO": "170 257",
+  "SE": "68 102",
+  "Montant Total": "238 359"
+ },
+ {
+  "N° Enregistrement": "00071884",
+  "N° Titre": "TO015716",
+  "Nom et Prenom": "Vve NDOBALET BEGOTO MARTIN née LARLEMGOTO NAOMIE",
+  "Montant Annuel": "1 048 452",
+  "Montant Trimestriel": "262 113",
+  "PTO": "262 113",
+  "SE": "52 423",
+  "Montant Total": "314 536"
+ },
+ {
+  "N° Enregistrement": "00060513",
+  "N° Titre": "TO015746",
+  "Nom et Prenom": "Vve ROT-MGUE MALLY NGUETOG née MANROBAL GABAROUM GISELE",
+  "Montant Annuel": "1 633 744",
+  "Montant Trimestriel": "408 436",
+  "PTO": "408 436",
+  "SE": "0",
+  "Montant Total": "408 436"
+ },
+ {
+  "N° Enregistrement": "00067368",
+  "N° Titre": "TO015795",
+  "Nom et Prenom": "Vve MAHOULI MASSOU née MABOUDENET BERTHE",
+  "Montant Annuel": "950 376",
+  "Montant Trimestriel": "237 594",
+  "PTO": "237 594",
+  "SE": "142 557",
+  "Montant Total": "380 151"
+ },
+ {
+  "N° Enregistrement": "00067962",
+  "N° Titre": "TO015830",
+  "Nom et Prenom": "Vve LAHEBET MADENE née KONSIAKTA ELIZABETH",
+  "Montant Annuel": "854 772",
+  "Montant Trimestriel": "213 693",
+  "PTO": "213 693",
+  "SE": "0",
+  "Montant Total": "213 693"
+ },
+ {
+  "N° Enregistrement": "00072085",
+  "N° Titre": "TO015845",
+  "Nom et Prenom": "Vve KLADINGAR NDIEKHOR née OTEIMADJI TILNGAR NGARMAIM",
+  "Montant Annuel": "509 220",
+  "Montant Trimestriel": "127 305",
+  "PTO": "127 305",
+  "SE": "76 383",
+  "Montant Total": "203 688"
+ },
+ {
+  "N° Enregistrement": "00035518",
+  "N° Titre": "TO015856",
+  "Nom et Prenom": "Vve KEINING NOUEMBA DAVID née PANGDEGAKERE",
+  "Montant Annuel": "360 180",
+  "Montant Trimestriel": "90 045",
+  "PTO": "90 045",
+  "SE": "0",
+  "Montant Total": "90 045"
+ },
+ {
+  "N° Enregistrement": "00072096",
+  "N° Titre": "TO015864",
+  "Nom et Prenom": "Vve SOUAD MAHAMAT TABOYE née AHMED MOHAMED MOHAGIR ADAM",
+  "Montant Annuel": "318 780",
+  "Montant Trimestriel": "79 695",
+  "PTO": "79 695",
+  "SE": "47 817",
+  "Montant Total": "127 512"
+ },
+ {
+  "N° Enregistrement": "00012251",
+  "N° Titre": "TO015907",
+  "Nom et Prenom": "Vve ABBAS MAOULOUD née FATIME AHMAT  ISMAIL",
+  "Montant Annuel": "485 624",
+  "Montant Trimestriel": "121 406",
+  "PTO": "121 406",
+  "SE": "0",
+  "Montant Total": "121 406"
+ },
+ {
+  "N° Enregistrement": "00070762",
+  "N° Titre": "TO015934",
+  "Nom et Prenom": "Vve OCRAN ANTHONY née GAWEI DJIMTADOUM",
+  "Montant Annuel": "931 500",
+  "Montant Trimestriel": "232 875",
+  "PTO": "232 875",
+  "SE": "0",
+  "Montant Total": "232 875"
+ },
+ {
+  "N° Enregistrement": "00067949",
+  "N° Titre": "TO015965",
+  "Nom et Prenom": "Vve ELHADJ BAKO ABDOULAYE née KAKA MOUSSA",
+  "Montant Annuel": "1 697 400",
+  "Montant Trimestriel": "424 350",
+  "PTO": "424 350",
+  "SE": "339 480",
+  "Montant Total": "763 830"
+ },
+ {
+  "N° Enregistrement": "00072297",
+  "N° Titre": "TO016028",
+  "Nom et Prenom": "Vve DJOGBET BAIYE DOUNIAN née NERIBAR ESTHER BELYOM",
+  "Montant Annuel": "770 040",
+  "Montant Trimestriel": "192 510",
+  "PTO": "192 510",
+  "SE": "0",
+  "Montant Total": "192 510"
+ },
+ {
+  "N° Enregistrement": "00072413",
+  "N° Titre": "TO016120",
+  "Nom et Prenom": "Vve MAHAMAT HASSAN ACYL née KHADIDJA OUCHE",
+  "Montant Annuel": "393 300",
+  "Montant Trimestriel": "98 325",
+  "PTO": "98 325",
+  "SE": "98 325",
+  "Montant Total": "196 650"
+ },
+ {
+  "N° Enregistrement": "00072524",
+  "N° Titre": "TO016179",
+  "Nom et Prenom": "Vve KOUMASSEM NDOLEMADJI née ALIMATA MONIQUE",
+  "Montant Annuel": "476 100",
+  "Montant Trimestriel": "119 025",
+  "PTO": "119 025",
+  "SE": "47 610",
+  "Montant Total": "166 635"
+ },
+ {
+  "N° Enregistrement": "00071964",
+  "N° Titre": "TO016181",
+  "Nom et Prenom": "Vve MBATNA BANDJANG née MIRONOVA ZEMFIRA",
+  "Montant Annuel": "1 173 688",
+  "Montant Trimestriel": "293 422",
+  "PTO": "293 422",
+  "SE": "0",
+  "Montant Total": "293 422"
+ },
+ {
+  "N° Enregistrement": "00056500",
+  "N° Titre": "TO016219",
+  "Nom et Prenom": "Vve NGARTOBAYE LONDADJIM née RAMADJI CLAIRE",
+  "Montant Annuel": "596 160",
+  "Montant Trimestriel": "149 040",
+  "PTO": "149 040",
+  "SE": "0",
+  "Montant Total": "149 040"
+ },
+ {
+  "N° Enregistrement": "00070304",
+  "N° Titre": "TO016463",
+  "Nom et Prenom": "Vve ABAKAR OUSMAN née MALDOU MESSALEH",
+  "Montant Annuel": "1 130 220",
+  "Montant Trimestriel": "282 555",
+  "PTO": "282 555",
+  "SE": "0",
+  "Montant Total": "282 555"
+ },
+ {
+  "N° Enregistrement": "00073135",
+  "N° Titre": "TO016507",
+  "Nom et Prenom": "Vve ANAGAM DEBONBELE MANSIRI née MAIPA GADJINGA",
+  "Montant Annuel": "546 480",
+  "Montant Trimestriel": "136 620",
+  "PTO": "136 620",
+  "SE": "54 648",
+  "Montant Total": "191 268"
+ },
+ {
+  "N° Enregistrement": "00073158",
+  "N° Titre": "TO016520",
+  "Nom et Prenom": "Vve IBET OUTHMAN ISSA née AWATIF ABAKAR ABDELHAMID",
+  "Montant Annuel": "435 944",
+  "Montant Trimestriel": "108 986",
+  "PTO": "108 986",
+  "SE": "87 192",
+  "Montant Total": "196 178"
+ },
+ {
+  "N° Enregistrement": "00071478",
+  "N° Titre": "TO016525",
+  "Nom et Prenom": "Vve MAINGAYE MBOTA née MBELGUEI JACQUELINE",
+  "Montant Annuel": "390 192",
+  "Montant Trimestriel": "97 548",
+  "PTO": "97 548",
+  "SE": "58 530",
+  "Montant Total": "156 078"
+ },
+ {
+  "N° Enregistrement": "00073204",
+  "N° Titre": "TO016539",
+  "Nom et Prenom": "Vve NADJIBAYE ISSAN-NGAR NAIBERT née ONGTETOUM MADELEINE",
+  "Montant Annuel": "1 614 600",
+  "Montant Trimestriel": "403 650",
+  "PTO": "403 650",
+  "SE": "161 460",
+  "Montant Total": "565 110"
+ },
+ {
+  "N° Enregistrement": "00073213",
+  "N° Titre": "TO016543",
+  "Nom et Prenom": "Vve TADET OUMAR ABDOUL née YATERE ALPHONSINE",
+  "Montant Annuel": "293 248",
+  "Montant Trimestriel": "73 312",
+  "PTO": "73 312",
+  "SE": "14 662",
+  "Montant Total": "87 974"
+ },
+ {
+  "N° Enregistrement": "00073239",
+  "N° Titre": "TO016555",
+  "Nom et Prenom": "Vve NOUMASSERI BEADMO née RITOM NANDOGONGAR  ALLIANCE",
+  "Montant Annuel": "1 159 200",
+  "Montant Trimestriel": "289 800",
+  "PTO": "289 800",
+  "SE": "115 920",
+  "Montant Total": "405 720"
+ },
+ {
+  "N° Enregistrement": "00073281",
+  "N° Titre": "TO016571",
+  "Nom et Prenom": "Vve ALI ABBA née NELOUMTA GOURO",
+  "Montant Annuel": "524 400",
+  "Montant Trimestriel": "131 100",
+  "PTO": "131 100",
+  "SE": "0",
+  "Montant Total": "131 100"
+ },
+ {
+  "N° Enregistrement": "00072846",
+  "N° Titre": "TO016600",
+  "Nom et Prenom": "Vve BANBOH ELVAM née DARADJA MOR",
+  "Montant Annuel": "1 889 080",
+  "Montant Trimestriel": "472 270",
+  "PTO": "472 270",
+  "SE": "0",
+  "Montant Total": "472 270"
+ },
+ {
+  "N° Enregistrement": "00073390",
+  "N° Titre": "TO016620",
+  "Nom et Prenom": "Vve DJIM- YANN NGARLEMDANA née YAMTA RACHEL",
+  "Montant Annuel": "966 000",
+  "Montant Trimestriel": "241 500",
+  "PTO": "241 500",
+  "SE": "144 900",
+  "Montant Total": "386 400"
+ },
+ {
+  "N° Enregistrement": "00073466",
+  "N° Titre": "TO016673",
+  "Nom et Prenom": "Vve BASMA AHMAT IDRISS née TAOUFIKH MAHAMAT IDRISS",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "27 170",
+  "Montant Total": "87 170"
+ },
+ {
+  "N° Enregistrement": "00059771",
+  "N° Titre": "TO016678",
+  "Nom et Prenom": "Vve BABA NDOCKAYE TOKARIB née MOUGOUMDJE LOUISE",
+  "Montant Annuel": "1 029 576",
+  "Montant Trimestriel": "257 394",
+  "PTO": "257 394",
+  "SE": "102 958",
+  "Montant Total": "360 352"
+ },
+ {
+  "N° Enregistrement": "00069314",
+  "N° Titre": "TO016701",
+  "Nom et Prenom": "Vve NANG YANAN MAYO SADAH née NELEM EMILIENNE",
+  "Montant Annuel": "523 948",
+  "Montant Trimestriel": "130 987",
+  "PTO": "130 987",
+  "SE": "209 580",
+  "Montant Total": "340 567"
+ },
+ {
+  "N° Enregistrement": "00069314",
+  "N° Titre": "TO016701",
+  "Nom et Prenom": "Vve NANG YANAN MAYO SADAH née MOITA NGARNOUDJINANG",
+  "Montant Annuel": "523 948",
+  "Montant Trimestriel": "130 987",
+  "PTO": "130 987",
+  "SE": "0",
+  "Montant Total": "130 987"
+ },
+ {
+  "N° Enregistrement": "00067619",
+  "N° Titre": "TO016743",
+  "Nom et Prenom": "Vve NDOKEM TOBYAN née NEROLEL JEANNETTE",
+  "Montant Annuel": "1 020 496",
+  "Montant Trimestriel": "255 124",
+  "PTO": "255 124",
+  "SE": "0",
+  "Montant Total": "255 124"
+ },
+ {
+  "N° Enregistrement": "00070792",
+  "N° Titre": "TO016782",
+  "Nom et Prenom": "Vve NDOUBA MERTA MICHEL née NDINKIRIM MOUADJIDI",
+  "Montant Annuel": "1 021 200",
+  "Montant Trimestriel": "255 300",
+  "PTO": "255 300",
+  "SE": "0",
+  "Montant Total": "255 300"
+ },
+ {
+  "N° Enregistrement": "00058823",
+  "N° Titre": "TO016826",
+  "Nom et Prenom": "Vve DJONKAMLA GOUAKREO née FALMATA MENKREO",
+  "Montant Annuel": "709 428",
+  "Montant Trimestriel": "177 357",
+  "PTO": "177 357",
+  "SE": "0",
+  "Montant Total": "177 357"
+ },
+ {
+  "N° Enregistrement": "00054953",
+  "N° Titre": "TO016827",
+  "Nom et Prenom": "Vve KYEBGNANE TCHAKFIENE née GAM-TCHALI",
+  "Montant Annuel": "828 192",
+  "Montant Trimestriel": "207 048",
+  "PTO": "207 048",
+  "SE": "0",
+  "Montant Total": "207 048"
+ },
+ {
+  "N° Enregistrement": "00068514",
+  "N° Titre": "TO016920",
+  "Nom et Prenom": "Orph DJIMTOLOUM KOUTEDJI tut DJERAMBETE DJIMTOLOUM OYONO",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "60 000",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00073825",
+  "N° Titre": "TO016939",
+  "Nom et Prenom": "Vve PODDI DJIMET BICHARA née KALIYA HAMIDA",
+  "Montant Annuel": "1 407 600",
+  "Montant Trimestriel": "351 900",
+  "PTO": "351 900",
+  "SE": "0",
+  "Montant Total": "351 900"
+ },
+ {
+  "N° Enregistrement": "00073957",
+  "N° Titre": "TO016961",
+  "Nom et Prenom": "Vve IDRISS NDELE MOUSSA YAYAMI née KALTOUMA ALLAFOUZA",
+  "Montant Annuel": "1 217 160",
+  "Montant Trimestriel": "304 290",
+  "PTO": "304 290",
+  "SE": "243 432",
+  "Montant Total": "547 722"
+ },
+ {
+  "N° Enregistrement": "00073959",
+  "N° Titre": "TO016963",
+  "Nom et Prenom": "Vve BERASSAL KLAMADJI née ROYOUMNGAYE DENISE",
+  "Montant Annuel": "1 086 872",
+  "Montant Trimestriel": "271 718",
+  "PTO": "271 718",
+  "SE": "108 688",
+  "Montant Total": "380 406"
+ },
+ {
+  "N° Enregistrement": "00073979",
+  "N° Titre": "TO016970",
+  "Nom et Prenom": "Vve MORBE DINGAMNDOH née MBAIHOUGAM JULIE",
+  "Montant Annuel": "735 264",
+  "Montant Trimestriel": "183 816",
+  "PTO": "183 816",
+  "SE": "147 052",
+  "Montant Total": "330 868"
+ },
+ {
+  "N° Enregistrement": "00073987",
+  "N° Titre": "TO016977",
+  "Nom et Prenom": "Vve NINGARO THAUBE BADE née KOULADOUMDENE MIKA",
+  "Montant Annuel": "1 187 148",
+  "Montant Trimestriel": "296 787",
+  "PTO": "296 787",
+  "SE": "0",
+  "Montant Total": "296 787"
+ },
+ {
+  "N° Enregistrement": "00072934",
+  "N° Titre": "TO016996",
+  "Nom et Prenom": "Vve BRAHIM MADY GUSTAVE née FATIME MAGUIRA",
+  "Montant Annuel": "1 202 256",
+  "Montant Trimestriel": "300 564",
+  "PTO": "300 564",
+  "SE": "0",
+  "Montant Total": "300 564"
+ },
+ {
+  "N° Enregistrement": "00072256",
+  "N° Titre": "TO017053",
+  "Nom et Prenom": "Vve BARNGONNLAOU BEKUDU LE NAIMIAN née NELOUM ANNE",
+  "Montant Annuel": "1 935 036",
+  "Montant Trimestriel": "483 759",
+  "PTO": "483 759",
+  "SE": "96 752",
+  "Montant Total": "580 511"
+ },
+ {
+  "N° Enregistrement": "00074113",
+  "N° Titre": "TO017104",
+  "Nom et Prenom": "Vve DJIDO DEBESS née SADIA ARMIYAOU",
+  "Montant Annuel": "440 632",
+  "Montant Trimestriel": "110 158",
+  "PTO": "110 158",
+  "SE": "88 128",
+  "Montant Total": "198 286"
+ },
+ {
+  "N° Enregistrement": "00066161",
+  "N° Titre": "TO017153",
+  "Nom et Prenom": "Vve NAN-TOÏMADINE AUDINAN née TAELIME COLETTE NDORDJI",
+  "Montant Annuel": "1 090 888",
+  "Montant Trimestriel": "272 722",
+  "PTO": "272 722",
+  "SE": "54 544",
+  "Montant Total": "327 266"
+ },
+ {
+  "N° Enregistrement": "00070275",
+  "N° Titre": "TO017175",
+  "Nom et Prenom": "Vve SAIIALLAH KOUBNGAR née CLAIRE KLADOUMBE",
+  "Montant Annuel": "1 121 168",
+  "Montant Trimestriel": "280 292",
+  "PTO": "280 292",
+  "SE": "168 174",
+  "Montant Total": "448 466"
+ },
+ {
+  "N° Enregistrement": "00074157",
+  "N° Titre": "TO017183",
+  "Nom et Prenom": "Vve OUMAR ABDERAMANE née MERAM HISSEIN WICHE",
+  "Montant Annuel": "989 112",
+  "Montant Trimestriel": "247 278",
+  "PTO": "247 278",
+  "SE": "197 824",
+  "Montant Total": "445 102"
+ },
+ {
+  "N° Enregistrement": "00074164",
+  "N° Titre": "TO017186",
+  "Nom et Prenom": "Vve KALLI TCHADJOUA EGUIDIMI née FATIME KEBIR",
+  "Montant Annuel": "838 624",
+  "Montant Trimestriel": "209 656",
+  "PTO": "209 656",
+  "SE": "209 655",
+  "Montant Total": "419 311"
+ },
+ {
+  "N° Enregistrement": "00074178",
+  "N° Titre": "TO017196",
+  "Nom et Prenom": "Orph MBAIRAM GONDJE tut MBAIRAM  RAMBAYE",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "164 874",
+  "Montant Total": "164 874"
+ },
+ {
+  "N° Enregistrement": "00074183",
+  "N° Titre": "TO017201",
+  "Nom et Prenom": "Vve NDIGUISSEM REBECCA née NADJIADOUM KOLELENGAR",
+  "Montant Annuel": "334 308",
+  "Montant Trimestriel": "83 577",
+  "PTO": "83 577",
+  "SE": "33 430",
+  "Montant Total": "117 007"
+ },
+ {
+  "N° Enregistrement": "00074185",
+  "N° Titre": "TO017203",
+  "Nom et Prenom": "Vve RAMADANE MOUSSA née DJOUALEU TCHOUAMEUTCHEU HELENE",
+  "Montant Annuel": "1 324 472",
+  "Montant Trimestriel": "331 118",
+  "PTO": "331 118",
+  "SE": "264 896",
+  "Montant Total": "596 014"
+ },
+ {
+  "N° Enregistrement": "00074190",
+  "N° Titre": "TO017208",
+  "Nom et Prenom": "Vve VINCENT DABOT née ANNAROSE ALLARENE",
+  "Montant Annuel": "387 088",
+  "Montant Trimestriel": "96 772",
+  "PTO": "96 772",
+  "SE": "58 062",
+  "Montant Total": "154 834"
+ },
+ {
+  "N° Enregistrement": "00074191",
+  "N° Titre": "TO017209",
+  "Nom et Prenom": "Vve KARIM EBE née RAMADA MOUSSA",
+  "Montant Annuel": "1 379 652",
+  "Montant Trimestriel": "344 913",
+  "PTO": "344 913",
+  "SE": "68 983",
+  "Montant Total": "413 896"
+ },
+ {
+  "N° Enregistrement": "00074194",
+  "N° Titre": "TO017212",
+  "Nom et Prenom": "Vve DJONKAMLA FRANCOIS née MAIDANWA NAIDANDI",
+  "Montant Annuel": "768 864",
+  "Montant Trimestriel": "192 216",
+  "PTO": "192 216",
+  "SE": "0",
+  "Montant Total": "192 216"
+ },
+ {
+  "N° Enregistrement": "00074195",
+  "N° Titre": "TO017214",
+  "Nom et Prenom": "Vve DJASRABAYE IMINGAR née LONODJI BENGUENG",
+  "Montant Annuel": "1 006 520",
+  "Montant Trimestriel": "251 630",
+  "PTO": "251 630",
+  "SE": "201 304",
+  "Montant Total": "452 934"
+ },
+ {
+  "N° Enregistrement": "00065860",
+  "N° Titre": "TO017232",
+  "Nom et Prenom": "Vve MAHAMAT ABOUKARI née KALTOUMA MAHAMAT",
+  "Montant Annuel": "1 034 480",
+  "Montant Trimestriel": "258 620",
+  "PTO": "258 620",
+  "SE": "0",
+  "Montant Total": "258 620"
+ },
+ {
+  "N° Enregistrement": "00065860",
+  "N° Titre": "TO017232",
+  "Nom et Prenom": "Orph MAHAMAT ABOUKARI tut ABAKAR MAHAMAT ABOUKARI",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "103 448",
+  "Montant Total": "103 448"
+ },
+ {
+  "N° Enregistrement": "00073554",
+  "N° Titre": "TO017278",
+  "Nom et Prenom": "Vve DINGAMNODJI KOILONGUINABE née MENOUDJI DJIMGON",
+  "Montant Annuel": "1 531 800",
+  "Montant Trimestriel": "382 950",
+  "PTO": "382 950",
+  "SE": "0",
+  "Montant Total": "382 950"
+ },
+ {
+  "N° Enregistrement": "00069516",
+  "N° Titre": "TO017306",
+  "Nom et Prenom": "Vve MBAIRESSEM MIANRO née YOKOOLOUM JULIE",
+  "Montant Annuel": "273 756",
+  "Montant Trimestriel": "68 439",
+  "PTO": "68 439",
+  "SE": "27 376",
+  "Montant Total": "95 815"
+ },
+ {
+  "N° Enregistrement": "00069731",
+  "N° Titre": "TO017313",
+  "Nom et Prenom": "Vve NDOHOUDOU MOUDOH MAIRO née YOLALEMEL BERNADETTE",
+  "Montant Annuel": "625 968",
+  "Montant Trimestriel": "156 492",
+  "PTO": "156 492",
+  "SE": "62 596",
+  "Montant Total": "219 088"
+ },
+ {
+  "N° Enregistrement": "00074347",
+  "N° Titre": "TO017320",
+  "Nom et Prenom": "Vve MOUNA ABAKAR née MAHAMAT ABDERAME DOUTOUM",
+  "Montant Annuel": "570 288",
+  "Montant Trimestriel": "142 572",
+  "PTO": "142 572",
+  "SE": "28 514",
+  "Montant Total": "171 086"
+ },
+ {
+  "N° Enregistrement": "00074262",
+  "N° Titre": "TO017327",
+  "Nom et Prenom": "Vve MBAIRE NAIBENE née NOUDJIGOMTO THERESE",
+  "Montant Annuel": "449 328",
+  "Montant Trimestriel": "112 332",
+  "PTO": "112 332",
+  "SE": "0",
+  "Montant Total": "112 332"
+ },
+ {
+  "N° Enregistrement": "00074261",
+  "N° Titre": "TO017328",
+  "Nom et Prenom": "Vve MOULNA BLAOUSSOU née PIVE GONDJE",
+  "Montant Annuel": "1 543 188",
+  "Montant Trimestriel": "385 797",
+  "PTO": "385 797",
+  "SE": "154 318",
+  "Montant Total": "540 115"
+ },
+ {
+  "N° Enregistrement": "00074365",
+  "N° Titre": "TO017332",
+  "Nom et Prenom": "Vve GUERTANGUE BETOBAYE née ANGELE NGARADOM",
+  "Montant Annuel": "840 216",
+  "Montant Trimestriel": "210 054",
+  "PTO": "210 054",
+  "SE": "168 044",
+  "Montant Total": "378 098"
+ },
+ {
+  "N° Enregistrement": "00074423",
+  "N° Titre": "TO017379",
+  "Nom et Prenom": "Vve ABAKAR AHMAED MIZEGUIL née NAGA ALI ABDOULAYE",
+  "Montant Annuel": "1 219 232",
+  "Montant Trimestriel": "304 808",
+  "PTO": "304 808",
+  "SE": "0",
+  "Montant Total": "304 808"
+ },
+ {
+  "N° Enregistrement": "00069703",
+  "N° Titre": "TO017413",
+  "Nom et Prenom": "Vve YAMANH BANGUEID née DOKDAYE KOUTCHOUGOU",
+  "Montant Annuel": "914 632",
+  "Montant Trimestriel": "228 658",
+  "PTO": "228 658",
+  "SE": "0",
+  "Montant Total": "228 658"
+ },
+ {
+  "N° Enregistrement": "00074463",
+  "N° Titre": "TO017420",
+  "Nom et Prenom": "Vve TORDEGUE JOSEPH née REBEYE NAIKORO",
+  "Montant Annuel": "475 068",
+  "Montant Trimestriel": "118 767",
+  "PTO": "118 767",
+  "SE": "118 765",
+  "Montant Total": "237 532"
+ },
+ {
+  "N° Enregistrement": "00068914",
+  "N° Titre": "TO017425",
+  "Nom et Prenom": "Vve AGUID MYA GARBAROUM MATHIEU née GUEMNGAYE ALBERTINE",
+  "Montant Annuel": "1 614 600",
+  "Montant Trimestriel": "403 650",
+  "PTO": "403 650",
+  "SE": "0",
+  "Montant Total": "403 650"
+ },
+ {
+  "N° Enregistrement": "00068914",
+  "N° Titre": "TO017425",
+  "Nom et Prenom": "Orph AGUID MYA GARBAROUM MATHIEU tut MADJIMBAYE AGUIDMYA",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "403 650",
+  "Montant Total": "403 650"
+ },
+ {
+  "N° Enregistrement": "00069150",
+  "N° Titre": "TO017524",
+  "Nom et Prenom": "Vve ABAKAR ZOUGOULOU née ZENABA ADOUM FADOUL",
+  "Montant Annuel": "449 192",
+  "Montant Trimestriel": "112 298",
+  "PTO": "112 298",
+  "SE": "0",
+  "Montant Total": "112 298"
+ },
+ {
+  "N° Enregistrement": "00074585",
+  "N° Titre": "TO017550",
+  "Nom et Prenom": "Vve KOREI MAHAMAT née FATIME CHAHA",
+  "Montant Annuel": "550 404",
+  "Montant Trimestriel": "137 601",
+  "PTO": "137 601",
+  "SE": "0",
+  "Montant Total": "137 601"
+ },
+ {
+  "N° Enregistrement": "00074610",
+  "N° Titre": "TO017562",
+  "Nom et Prenom": "Vve DOULGUE GAG née NEDJE BAPAH EVODIE",
+  "Montant Annuel": "290 316",
+  "Montant Trimestriel": "72 579",
+  "PTO": "72 579",
+  "SE": "58 064",
+  "Montant Total": "130 643"
+ },
+ {
+  "N° Enregistrement": "00074482",
+  "N° Titre": "TO017563",
+  "Nom et Prenom": "Vve MBORMBAYE THEODORE née RONEL RUTH",
+  "Montant Annuel": "622 168",
+  "Montant Trimestriel": "155 542",
+  "PTO": "155 542",
+  "SE": "93 324",
+  "Montant Total": "248 866"
+ },
+ {
+  "N° Enregistrement": "00069762",
+  "N° Titre": "TO017565",
+  "Nom et Prenom": "Vve NEALMBAYE LOBET née REBEYE  CELESTINE",
+  "Montant Annuel": "957 032",
+  "Montant Trimestriel": "239 258",
+  "PTO": "239 258",
+  "SE": "0",
+  "Montant Total": "239 258"
+ },
+ {
+  "N° Enregistrement": "00063965",
+  "N° Titre": "TO017656",
+  "Nom et Prenom": "Vve NADJIWAYE TATOLA née SILABIM NADJIWAYE",
+  "Montant Annuel": "651 304",
+  "Montant Trimestriel": "162 826",
+  "PTO": "162 826",
+  "SE": "65 130",
+  "Montant Total": "227 956"
+ },
+ {
+  "N° Enregistrement": "00074765",
+  "N° Titre": "TO017702",
+  "Nom et Prenom": "Vve PABEY MILCA née MBOGO NGANGUINA",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00074806",
+  "N° Titre": "TO017733",
+  "Nom et Prenom": "Vve DJADINA DANIEL née MADYOM DADJINGAR",
+  "Montant Annuel": "1 070 648",
+  "Montant Trimestriel": "267 662",
+  "PTO": "267 662",
+  "SE": "0",
+  "Montant Total": "267 662"
+ },
+ {
+  "N° Enregistrement": "00074841",
+  "N° Titre": "TO017767",
+  "Nom et Prenom": "Vve SOUABE PABILI née MASSERYABE DESIREE",
+  "Montant Annuel": "466 268",
+  "Montant Trimestriel": "116 567",
+  "PTO": "116 567",
+  "SE": "116 565",
+  "Montant Total": "233 132"
+ },
+ {
+  "N° Enregistrement": "00055858",
+  "N° Titre": "TO017778",
+  "Nom et Prenom": "Vve NODJIATI DJIMTOLNGAR née MOUSSAL NDILNOUDJIBE",
+  "Montant Annuel": "496 800",
+  "Montant Trimestriel": "124 200",
+  "PTO": "124 200",
+  "SE": "0",
+  "Montant Total": "124 200"
+ },
+ {
+  "N° Enregistrement": "00074865",
+  "N° Titre": "TO017800",
+  "Nom et Prenom": "Vve NGAOUDJIM JEROME née LARKINGAM LUCIE",
+  "Montant Annuel": "826 504",
+  "Montant Trimestriel": "206 626",
+  "PTO": "206 626",
+  "SE": "206 625",
+  "Montant Total": "413 251"
+ },
+ {
+  "N° Enregistrement": "00074871",
+  "N° Titre": "TO017810",
+  "Nom et Prenom": "Vve AHMED MAHAMAT AMBA née ADAWIYA BRAHIM",
+  "Montant Annuel": "1 048 800",
+  "Montant Trimestriel": "262 200",
+  "PTO": "262 200",
+  "SE": "262 200",
+  "Montant Total": "524 400"
+ },
+ {
+  "N° Enregistrement": "00074881",
+  "N° Titre": "TO017820",
+  "Nom et Prenom": "Vve HASSAN BASKA née FATIME MAL ADDA",
+  "Montant Annuel": "956 368",
+  "Montant Trimestriel": "239 092",
+  "PTO": "239 092",
+  "SE": "239 090",
+  "Montant Total": "478 182"
+ },
+ {
+  "N° Enregistrement": "00074882",
+  "N° Titre": "TO017822",
+  "Nom et Prenom": "Vve MBAIRAM KOULAYO née MBAIHINGAM NERAMBAYE",
+  "Montant Annuel": "959 340",
+  "Montant Trimestriel": "239 835",
+  "PTO": "239 835",
+  "SE": "143 901",
+  "Montant Total": "383 736"
+ },
+ {
+  "N° Enregistrement": "00074815",
+  "N° Titre": "TO017835",
+  "Nom et Prenom": "Vve ASNDAYE NAMOUDJINGAR née ELDJOUMA HAROUNA",
+  "Montant Annuel": "943 920",
+  "Montant Trimestriel": "235 980",
+  "PTO": "235 980",
+  "SE": "0",
+  "Montant Total": "235 980"
+ },
+ {
+  "N° Enregistrement": "00055528",
+  "N° Titre": "TO017885",
+  "Nom et Prenom": "Vve ABDERAMANE ABDALLAH née AMINE MAHAMAT",
+  "Montant Annuel": "1 028 064",
+  "Montant Trimestriel": "257 016",
+  "PTO": "257 016",
+  "SE": "0",
+  "Montant Total": "257 016"
+ },
+ {
+  "N° Enregistrement": "00071065",
+  "N° Titre": "TO017904",
+  "Nom et Prenom": "Vve MAHOULI OUANI née MALLOUMI PAULINE",
+  "Montant Annuel": "696 760",
+  "Montant Trimestriel": "174 190",
+  "PTO": "174 190",
+  "SE": "69 676",
+  "Montant Total": "243 866"
+ },
+ {
+  "N° Enregistrement": "00035468",
+  "N° Titre": "TO017927",
+  "Nom et Prenom": "Vve DEGLOS ALLOMTCHOH DENIS née DEBELE MARIE",
+  "Montant Annuel": "334 220",
+  "Montant Trimestriel": "83 555",
+  "PTO": "83 555",
+  "SE": "0",
+  "Montant Total": "83 555"
+ },
+ {
+  "N° Enregistrement": "00035468",
+  "N° Titre": "TO017927",
+  "Nom et Prenom": "Vve DEGLOS ALLOMTCHOH DENIS née KADIDJA JEANISE",
+  "Montant Annuel": "334 220",
+  "Montant Trimestriel": "83 555",
+  "PTO": "83 555",
+  "SE": "0",
+  "Montant Total": "83 555"
+ },
+ {
+  "N° Enregistrement": "00057497",
+  "N° Titre": "TO017950",
+  "Nom et Prenom": "Vve CANTON KESSELY EMILE née ASSOUM PORDOUM",
+  "Montant Annuel": "1 037 400",
+  "Montant Trimestriel": "259 350",
+  "PTO": "259 350",
+  "SE": "0",
+  "Montant Total": "259 350"
+ },
+ {
+  "N° Enregistrement": "00048253",
+  "N° Titre": "TO017987",
+  "Nom et Prenom": "Vve LARMAN NAOROUM YACOUB née BOGUENA BEALTA DENISE",
+  "Montant Annuel": "1 027 044",
+  "Montant Trimestriel": "256 761",
+  "PTO": "256 761",
+  "SE": "0",
+  "Montant Total": "256 761"
+ },
+ {
+  "N° Enregistrement": "00069648",
+  "N° Titre": "TO017988",
+  "Nom et Prenom": "Vve DANKI SYLVAIN née SAHNONE OURO",
+  "Montant Annuel": "963 576",
+  "Montant Trimestriel": "240 894",
+  "PTO": "240 894",
+  "SE": "0",
+  "Montant Total": "240 894"
+ },
+ {
+  "N° Enregistrement": "00019865",
+  "N° Titre": "TO018002",
+  "Nom et Prenom": "Vve MBAYENZIO LAOUGOUSSOU née BONDE YOBOROUM MONIQUE",
+  "Montant Annuel": "240 000",
+  "Montant Trimestriel": "60 000",
+  "PTO": "60 000",
+  "SE": "0",
+  "Montant Total": "60 000"
+ },
+ {
+  "N° Enregistrement": "00065622",
+  "N° Titre": "TO018075",
+  "Nom et Prenom": "Vve BRAHIM MAHAMAT ABDOULAYE née KHADIDJA  AHMAT",
+  "Montant Annuel": "1 614 600",
+  "Montant Trimestriel": "403 650",
+  "PTO": "403 650",
+  "SE": "0",
+  "Montant Total": "403 650"
+ },
+ {
+  "N° Enregistrement": "00069521",
+  "N° Titre": "TO018100",
+  "Nom et Prenom": "Vve MISSISSEDE NATOINGAR née DJARA TONTANGAR",
+  "Montant Annuel": "775 008",
+  "Montant Trimestriel": "193 752",
+  "PTO": "193 752",
+  "SE": "0",
+  "Montant Total": "193 752"
+ },
+ {
+  "N° Enregistrement": "00067781",
+  "N° Titre": "TO018105",
+  "Nom et Prenom": "Vve DJERABE MBAINDOH née DERODJE MBAIHIBI SILA",
+  "Montant Annuel": "506 736",
+  "Montant Trimestriel": "126 684",
+  "PTO": "126 684",
+  "SE": "0",
+  "Montant Total": "126 684"
+ },
+ {
+  "N° Enregistrement": "00056320",
+  "N° Titre": "TO018107",
+  "Nom et Prenom": "Vve SIMADJI HASSANE KADADOUM née NEPIDE DOUMDE",
+  "Montant Annuel": "828 192",
+  "Montant Trimestriel": "207 048",
+  "PTO": "207 048",
+  "SE": "0",
+  "Montant Total": "207 048"
+ },
+ {
+  "N° Enregistrement": "00075379",
+  "N° Titre": "TO018172",
+  "Nom et Prenom": "Vve MBAYO MBAINDER née ELDJIMA DOGOMOU",
+  "Montant Annuel": "1 324 800",
+  "Montant Trimestriel": "331 200",
+  "PTO": "331 200",
+  "SE": "198 720",
+  "Montant Total": "529 920"
+ },
+ {
+  "N° Enregistrement": "00075389",
+  "N° Titre": "TO018183",
+  "Nom et Prenom": "Vve ABDOULAYE JEAN née DEGOSSOU JEANNETTE",
+  "Montant Annuel": "1 131 600",
+  "Montant Trimestriel": "282 900",
+  "PTO": "282 900",
+  "SE": "0",
+  "Montant Total": "282 900"
+ },
+ {
+  "N° Enregistrement": "00067341",
+  "N° Titre": "TO018225",
+  "Nom et Prenom": "Vve DANAN DJIMTAINAR née IYADOUM CLEMENTINE",
+  "Montant Annuel": "712 784",
+  "Montant Trimestriel": "178 196",
+  "PTO": "178 196",
+  "SE": "71 278",
+  "Montant Total": "249 474"
+ },
+ {
+  "N° Enregistrement": "00075469",
+  "N° Titre": "TO018265",
+  "Nom et Prenom": "Vve MAHAMAT SEITCHIMI née FALMATA MBODOU",
+  "Montant Annuel": "348 068",
+  "Montant Trimestriel": "87 017",
+  "PTO": "87 017",
+  "SE": "0",
+  "Montant Total": "87 017"
+ },
+ {
+  "N° Enregistrement": "00075469",
+  "N° Titre": "TO018265",
+  "Nom et Prenom": "Orph MAHAMAT SEITCHIMI tut MAMADOU MAHAMAT SEITCHIMI",
+  "Montant Annuel": "0",
+  "Montant Trimestriel": "0",
+  "PTO": "0",
+  "SE": "174 035",
+  "Montant Total": "174 035"
+ },
+ {
+  "N° Enregistrement": "00075470",
+  "N° Titre": "TO018266",
+  "Nom et Prenom": "Vve BASSOU MITSOU NICOLAS née FIRIMANOU TARINA HONORINE",
+  "Montant Annuel": "819 720",
+  "Montant Trimestriel": "204 930",
+  "PTO": "204 930",
+  "SE": "163 944",
+  "Montant Total": "368 874"
+ },
+ {
+  "N° Enregistrement": "00075471",
+  "N° Titre": "TO018267",
+  "Nom et Prenom": "Vve MAHAMAT KHAMIS née KHADIDJA SIGUER GADI",
+  "Montant Annuel": "814 200",
+  "Montant Trimestriel": "203 550",
+  "PTO": "203 550",
+  "SE": "160 080",
+  "Montant Total": "363 630"
+ },
+ {
+  "N° Enregistrement": "00075504",
+  "N° Titre": "TO018292",
+  "Nom et Prenom": "Vve MAKALBAYE RAMTA née IGUEMAL GATOU",
+  "Montant Annuel": "574 768",
+  "Montant Trimestriel": "143 692",
+  "PTO": "143 692",
+  "SE": "28 738",
+  "Montant Total": "172 430"
+ },
+ {
+  "N° Enregistrement": "00070613",
+  "N° Titre": "TO018299",
+  "Nom et Prenom": "Vve GABSOUBO HINNENE ZEUHIMBA née FERNONE PORE",
+  "Montant Annuel": "1 301 688",
+  "Montant Trimestriel": "325 422",
+  "PTO": "325 422",
+  "SE": "0",
+  "Montant Total": "325 422"
+ },
+ {
+  "N° Enregistrement": "00075513",
+  "N° Titre": "TO018305",
+  "Nom et Prenom": "Vve NODJITOLABAYE KOULADOUMADJI née NELIM MBAIHOULOUM",
+  "Montant Annuel": "974 384",
+  "Montant Trimestriel": "243 596",
+  "PTO": "243 596",
+  "SE": "97 438",
+  "Montant Total": "341 034"
+ },
+ {
+  "N° Enregistrement": "00075514",
+  "N° Titre": "TO018307",
+  "Nom et Prenom": "Vve MEKOUTOU NGADZOG née DERMIAN FRANCOISE",
+  "Montant Annuel": "963 584",
+  "Montant Trimestriel": "240 896",
+  "PTO": "240 896",
+  "SE": "192 716",
+  "Montant Total": "433 612"
+ },
+ {
+  "N° Enregistrement": "00075544",
+  "N° Titre": "TO018333",
+  "Nom et Prenom": "Vve AMINE BOUKHARI ABAKAR née AHMAT MAKI ABAKAR",
+  "Montant Annuel": "291 040",
+  "Montant Trimestriel": "72 760",
+  "PTO": "72 760",
+  "SE": "116 416",
+  "Montant Total": "189 176"
+ },
+ {
+  "N° Enregistrement": "00067365",
+  "N° Titre": "TO018370",
+  "Nom et Prenom": "Vve BELONGAR MOROMNGAR née NODJIMGOTO YABIGUE",
+  "Montant Annuel": "800 400",
+  "Montant Trimestriel": "200 100",
+  "PTO": "200 100",
+  "SE": "40 020",
+  "Montant Total": "240 120"
+ },
+ {
+  "N° Enregistrement": "00067963",
+  "N° Titre": "TO018773",
+  "Nom et Prenom": "Vve MAHAMAT MOUGADAM née MARIAM MAHAMAT ALI",
+  "Montant Annuel": "1 001 464",
+  "Montant Trimestriel": "250 366",
+  "PTO": "250 366",
+  "SE": "200 292",
+  "Montant Total": "450 658"
+ },
+ {
+  "N° Enregistrement": "00070757",
+  "N° Titre": "TO018821",
+  "Nom et Prenom": "Vve ASGUET HENRI née KADJILOBENDI HELENE",
+  "Montant Annuel": "745 200",
+  "Montant Trimestriel": "186 300",
+  "PTO": "186 300",
+  "SE": "0",
+  "Montant Total": "186 300"
+ },
+ {
+  "N° Enregistrement": "00063976",
+  "N° Titre": "TO019008",
+  "Nom et Prenom": "Vve MOUSSA WAYOR née MARIAM DARNACE SABAH",
+  "Montant Annuel": "1 531 800",
+  "Montant Trimestriel": "382 950",
+  "PTO": "382 950",
+  "SE": "0",
+  "Montant Total": "382 950"
+ }
+]
+}

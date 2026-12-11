@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 5px;
+        }
+        th {
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <h2>Liste des agents sélectionnés</h2>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">Numéro d'enregistrement</th>
+                <th scope="col">Numéro Titre</th>
+                <th scope="col">Nom et Prénom</th>
+                <th scope="col">Montant Annuel</th>
+                <th scope="col">Montant Trimestriel</th>
+                <th scope="col">Montant Total</th>
+                <th scope="col">PTO</th>
+                <th scope="col">Téléphone</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for agent in agents %}
+            <tr>
+                <td>{{ agent.numeroEnregistrement }}</td>
+                <td>{{ agent.numeroTitre }}</td>
+                <td>{{ agent.nomPrenom }}</td>
+                <td>{{ agent.montantAnnuel }}</td>
+                <td>{{ agent.montantTrimestriel }}</td>
+                <td>{{ agent.montantTotal }}</td>
+                <td>{{ agent.pto }}</td>
+                <td>{{ agent.numeroTelephone }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table >
+
+        <h2>Liste des agents par virement bancaire selectionnée</h2>
+    <table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Numéro d'enregistrement</th>
+            <th scope="col">Numéro de titre</th>
+            <th scope="col">Nom et prénom</th>
+            <th scope="col">Montant annuel</th>
+            <th scope="col">Montant trimestriel</th>
+             <th scope="col">Net A Payer</th>
+            <th scope="col">Montant total</th>
+            <th scope="col">Numero Compte</th>
+            <th scope="col">Banque </th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for result in results %}
+            <tr>
+                <td>{{ result.numeroEnregistrement }}</td>
+                <td>{{ result.numeroTitre }}</td>
+                <td>{{ result.nomPrenom }}</td>
+                <td>{{ result.montantAnnuel }}</td>
+                <td>{{ result.montantTrimestriel }}</td>
+                <td>{{ result.netAPayer }}</td>
+                 <td>{{ result.montantTotal }}</td>
+                <td>{{ result.numeroCompte }}</td>
+                <td>{{ result.banque }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+        <h2>Liste des veuves selectionnée </h2>
+    <table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Numéro d'enregistrement</th>
+            <th scope="col">Numéro de titre</th>
+            <th scope="col">Nom et prénom</th>
+            <th scope="col">Montant annuel</th>
+            <th scope="col">Montant trimestriel</th>
+            <th scope="col">Montant Total</th>
+            <th scope="col">PTO</th>
+            <th scope="col">Numero Téléphone</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for result in results %}
+            <tr>
+                <td>{{ result.numeroEnregistrement }}</td>
+                <td>{{ result.numeroTitre }}</td>
+                <td>{{ result.nomPrenom }}</td>
+                <td>{{ result.montantAnnuel }}</td>
+                <td>{{ result.montantTrimestriel }}</td>
+                 <td>{{ result.montantTotal }}</td>
+                <td>{{ result.pto }}</td>
+                <td>{{ result.numeroTelephone }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+        <h2>Liste des veuves par virement bancaire selectionnée</h2>
+    <table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Numéro d'enregistrement</th>
+            <th scope="col">Numéro de titre</th>
+            <th scope="col">Nom et prénom</th>
+            <th scope="col">Montant annuel</th>
+            <th scope="col">Montant trimestriel</th>
+            <th scope="col">Montant Total</th>
+            <th scope="col">PTO</th>
+            <th scope="col">SE</th>
+            <th scope="col">Numero Compte</th>
+            <th scope="col">Banque </th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for result in results %}
+            <tr>
+                <td>{{ result.numeroEnregistrement }}</td>
+                <td>{{ result.numeroTitre }}</td>
+                <td>{{ result.nomPrenom }}</td>
+                <td>{{ result.montantAnnuel }}</td>
+                <td>{{ result.montantTrimestriel }}</td>
+                <td>{{ result.montantTotal }}</td>
+                <td>{{ result.pto }}</td>
+                <td>{{ result.se }}</td>
+                <td>{{ result.numeroCompte }}</td>
+                <td>{{ result.banque }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+</body>
+</html>
